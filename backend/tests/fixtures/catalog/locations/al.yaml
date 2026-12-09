@@ -1,0 +1,115 @@
+# Miejscowości w Albanii. Współrzędne: Nominatim (OSM), 2026-10-16.
+# radius_m        – domyślny promień wyszukiwania od centrum
+# tourism_weight  – znaczenie turystyczne (0–1), wpływa na wynik leadów z branży hospitality
+# market_weight   – potencjał rynku usług lokalnych (0–1), wpływa na wynik leadów usługowych
+# priority        – miejscowość priorytetowa w trybie "Odkrywaj okazje"
+country: AL
+locations:
+  - key: al-ksamil
+    name: Ksamil
+    ascii_name: Ksamil
+    aliases: [Ksamili]
+    region: Qarku i Vlorës
+    lat: 39.77014
+    lon: 20.00379
+    radius_m: 2500
+    tourism_weight: 1.0
+    market_weight: 0.5
+    priority: true
+    smart_order: 1
+  - key: al-sarande
+    name: Sarandë
+    ascii_name: Sarande
+    aliases: [Saranda, Sarande, Sarandës]
+    region: Qarku i Vlorës
+    lat: 39.87522
+    lon: 20.00653
+    radius_m: 3500
+    tourism_weight: 1.0
+    market_weight: 0.6
+    priority: true
+    smart_order: 2
+  - key: al-himare
+    name: Himarë
+    ascii_name: Himare
+    aliases: [Himara, Himare, Himarës]
+    region: Qarku i Vlorës
+    lat: 40.10216
+    lon: 19.7473
+    radius_m: 3000
+    tourism_weight: 0.95
+    market_weight: 0.4
+    priority: true
+    smart_order: 3
+  - key: al-vlore
+    name: Vlorë
+    ascii_name: Vlore
+    aliases: [Vlora, Vlore, Valona, Vlorës]
+    region: Qarku i Vlorës
+    lat: 40.47076
+    lon: 19.49127
+    radius_m: 6000
+    tourism_weight: 0.85
+    market_weight: 0.7
+    priority: true
+    smart_order: 4
+  - key: al-durres
+    name: Durrës
+    ascii_name: Durres
+    aliases: [Durrësi, Durres, Durazzo, Durrësit]
+    region: Qarku i Durrësit
+    lat: 41.31325
+    lon: 19.44623
+    radius_m: 6000
+    tourism_weight: 0.8
+    market_weight: 0.7
+    priority: true
+    smart_order: 5
+  - key: al-tirane
+    name: Tiranë
+    ascii_name: Tirane
+    aliases: [Tirana, Tirane, Tiranës]
+    region: Qarku i Tiranës
+    lat: 41.32815
+    lon: 19.81844
+    radius_m: 7000
+    tourism_weight: 0.6
+    market_weight: 0.9
+    priority: true
+    smart_order: 6
+  - key: al-gjirokaster
+    name: Gjirokastër
+    ascii_name: Gjirokaster
+    aliases: [Gjirokastra, Gjirokaster, Gjirokastrës]
+    region: Qarku i Gjirokastrës
+    lat: 40.07709
+    lon: 20.13934
+    radius_m: 3000
+    tourism_weight: 0.85
+    market_weight: 0.4
+    priority: false
+    smart_order: 7
+  - key: al-berat
+    name: Berat
+    ascii_name: Berat
+    aliases: [Berati, Beratit]
+    region: Qarku i Beratit
+    lat: 40.70186
+    lon: 19.95808
+    radius_m: 3000
+    tourism_weight: 0.85
+    market_weight: 0.4
+    priority: false
+    smart_order: 8
+  - key: al-shkoder
+    name: Shkodër
+    ascii_name: Shkoder
+    aliases: [Shkodra, Shkoder, Scutari, Shkodrës]
+    region: Qarku i Shkodrës
+    lat: 42.06814
+    lon: 19.51214
+    radius_m: 4000
+    tourism_weight: 0.7
+    market_weight: 0.6
+    priority: false
+    smart_order: 9

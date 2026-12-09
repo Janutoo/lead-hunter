@@ -1,0 +1,187 @@
+# Branże i ich mapowanie na klasyfikacje dostawców danych.
+#
+# osm         – selektory tagów Overpass (każdy selektor to osobne zapytanie w unii)
+# overture    – tokeny taksonomii Overture; dopasowanie, gdy token występuje w basic_category,
+#               taxonomy.primary lub dowolnym elemencie taxonomy.hierarchy
+#               (wartości zweryfikowane na wydaniu 2026-09-23.1)
+# name_regex  – opcjonalny filtr nazwy (np. beach bary); stosowany do wyników obu dostawców
+# value_weight – wartość branży dla studia (0–1), wpływa na wynik leada
+# approximate – mapowanie przybliżone (dostawcy nie rozróżniają tej kategorii dokładnie)
+
+hospitality:
+  label_pl: Turystyka i gastronomia
+  label_en: Tourism and hospitality
+  industries:
+    restaurants:
+      label_pl: Restauracje
+      label_en: Restaurants
+      value_weight: 1.0
+      osm: ['["amenity"="restaurant"]']
+      overture: [restaurant]
+    traditional_restaurants:
+      label_pl: Restauracje tradycyjne / regionalne
+      label_en: Traditional / regional restaurants
+      value_weight: 1.0
+      approximate: true
+      note: Na podstawie kuchni regionalnej w OSM i kategorii kuchni w Overture.
+      note_en: Based on regional cuisine in OSM and cuisine categories in Overture.
+      osm: ['["amenity"="restaurant"]["cuisine"~"regional|albanian|polish|balkan|greek|traditional|local|mediterranean|seafood",i]']
+      overture: [polish_restaurant, eastern_european_restaurant, central_european_restaurant, greek_restaurant, albanian_restaurant, balkan_restaurant, mediterranean_restaurant, seafood_restaurant]
+    beach_bars:
+      label_pl: Beach bary i kluby plażowe
+      label_en: Beach bars and beach clubs
+      value_weight: 0.9
+      approximate: true
+      note: Bary, kawiarnie i restauracje z "beach/plazh" w nazwie lub oznaczone jako plażowe.
+      note_en: Bars, cafés and restaurants with "beach/plazh" in the name or tagged as beach venues.
+      osm: ['["amenity"~"^(bar|cafe|restaurant|pub)$"]["name"~"beach|plazh|plaż|lido",i]', '["leisure"="beach_resort"]["name"]']
+      overture: [bar, cafe, restaurant, lounge, beach_resort, beach_club]
+      name_regex: '(?i)beach|plazh|plaż|lido|playa|spiaggia'
+    cafes:
+      label_pl: Kawiarnie
+      label_en: Cafés
+      value_weight: 0.75
+      osm: ['["amenity"="cafe"]']
+      overture: [cafe, coffee_shop]
+    bars:
+      label_pl: Bary i bary koktajlowe
+      label_en: Bars and cocktail bars
+      value_weight: 0.75
+      osm: ['["amenity"~"^(bar|pub)$"]']
+      overture: [bar, lounge]
+    hotels:
+      label_pl: Hotele
+      label_en: Hotels
+      note: W tym hotele butikowe – źródła ich nie rozróżniają.
+      note_en: Includes boutique hotels – the sources do not tell them apart.
+      value_weight: 1.0
+      osm: ['["tourism"~"^(hotel|motel)$"]']
+      overture: [hotel, motel, resort, beach_resort]
+    guesthouses:
+      label_pl: Pensjonaty, hostele, B&B
+      label_en: Guesthouses, hostels, B&Bs
+      value_weight: 0.95
+      osm: ['["tourism"~"^(guest_house|hostel)$"]']
+      overture: [bed_and_breakfast, hostel, guest_house, lodge, inn]
+    apartments:
+      label_pl: Apartamenty i wynajem wakacyjny
+      label_en: Apartments and holiday rentals
+      value_weight: 0.95
+      osm: ['["tourism"~"^(apartment|chalet)$"]']
+      overture: [private_lodging, holiday_rental_home, service_apartment, cottage, cabin, vacation_rental_agent]
+    tour_operators:
+      label_pl: Biura podróży i touroperatorzy
+      label_en: Travel agencies and tour operators
+      value_weight: 0.9
+      osm: ['["shop"="travel_agency"]', '["office"~"^(travel_agent|tourism|guide)$"]']
+      overture: [tour_operator, travel_agent, boat_tour, sightseeing_tour_agency, travel_company]
+    boat_rental:
+      label_pl: Wypożyczalnie łodzi i sprzętu wodnego
+      label_en: Boat and water sports rentals
+      value_weight: 0.85
+      osm: ['["amenity"="boat_rental"]', '["shop"="boat_rental"]', '["leisure"="water_park"]["name"]']
+      overture: [boat_rental_and_training, canoe_and_kayak_hire_service, jet_skis_rental, boat_charter]
+    car_rental:
+      label_pl: Wypożyczalnie samochodów
+      label_en: Car rentals
+      value_weight: 0.85
+      osm: ['["amenity"="car_rental"]']
+      overture: [car_rental_service, vehicle_rental_service, scooter_rental, motorcycle_rental]
+    diving:
+      label_pl: Centra nurkowe
+      label_en: Diving centres
+      value_weight: 0.85
+      osm: ['["shop"="scuba_diving"]', '["sport"="scuba_diving"]["name"]']
+      overture: [scuba_diving_center, scuba_diving_instruction, diving_center, dive_shop]
+    tourist_services:
+      label_pl: Inne usługi turystyczne
+      label_en: Other tourist services
+      value_weight: 0.75
+      approximate: true
+      osm: ['["tourism"="camp_site"]["name"]', '["amenity"="bicycle_rental"]["name"]']
+      overture: [travel_service, campground, atv_rental_tour, bike_rental, rv_park]
+
+local_services:
+  label_pl: Usługi lokalne
+  label_en: Local services
+  industries:
+    construction:
+      label_pl: Firmy budowlane
+      label_en: Construction companies
+      value_weight: 0.85
+      osm: ['["craft"~"^(builder|roofer|stonemason|bricklayer|scaffolder)$"]', '["office"="construction_company"]']
+      overture: [building_or_construction_service, contractor, general_contractor, roofing, masonry_concrete, construction_services]
+    renovation:
+      label_pl: Remonty i wykończenia wnętrz
+      label_en: Renovation and interior finishing
+      value_weight: 0.8
+      osm: ['["craft"~"^(tiler|plasterer|painter|floorer|parquet_layer|window_construction|glaziery)$"]']
+      overture: [painting, flooring, windows_installation, interior_design, drywall_installation, tiling, damage_restoration, door_sales_service]
+    plumbing:
+      label_pl: Hydraulicy
+      label_en: Plumbers
+      value_weight: 0.7
+      osm: ['["craft"="plumber"]']
+      overture: [plumbing]
+    electricians:
+      label_pl: Elektrycy
+      label_en: Electricians
+      value_weight: 0.7
+      osm: ['["craft"="electrician"]']
+      overture: [electrician]
+    hvac:
+      label_pl: HVAC, pompy ciepła, fotowoltaika
+      label_en: HVAC, heat pumps, solar PV
+      value_weight: 0.85
+      osm: ['["craft"~"^(hvac|heating_engineer|insulation|solar)$"]']
+      overture: [hvac_service, solar_installation, heating_and_air_conditioning, insulation_installation]
+    auto_repair:
+      label_pl: Warsztaty samochodowe
+      label_en: Car repair shops
+      value_weight: 0.7
+      osm: ['["shop"~"^(car_repair|tyres)$"]']
+      overture: [automotive_repair, auto_body_shop, tire_dealer_and_repair, truck_repair]
+    car_detailing:
+      label_pl: Myjnie i detailing
+      label_en: Car washes and detailing
+      value_weight: 0.75
+      osm: ['["amenity"="car_wash"]["name"]', '["shop"="car_repair"]["service:vehicle:detailing"="yes"]']
+      overture: [car_wash, auto_detailing, car_window_tinting, auto_customization]
+    hairdressers:
+      label_pl: Fryzjerzy i barberzy
+      label_en: Hairdressers and barbers
+      value_weight: 0.7
+      osm: ['["shop"="hairdresser"]']
+      overture: [hair_salon, barber]
+    beauty:
+      label_pl: Salony kosmetyczne
+      label_en: Beauty salons
+      value_weight: 0.75
+      osm: ['["shop"~"^(beauty|massage|tattoo)$"]']
+      overture: [beauty_salon, nail_salon, skin_care_and_makeup, tanning_salon, massage_therapy, spa]
+    cleaning:
+      label_pl: Firmy sprzątające
+      label_en: Cleaning companies
+      value_weight: 0.65
+      osm: ['["craft"="cleaning"]', '["office"="cleaning"]', '["shop"="dry_cleaning"]["name"]']
+      overture: [home_cleaning, carpet_cleaning, cleaning_service, commercial_cleaning, dry_cleaning]
+    transport:
+      label_pl: Transport lokalny
+      label_en: Local transport
+      value_weight: 0.65
+      approximate: true
+      osm: ['["office"~"^(moving_company|logistics|taxi)$"]', '["craft"="removal"]']
+      overture: [taxi_service, freight_and_cargo_service, moving_company, bus_charter, trucking_company]
+    furniture:
+      label_pl: Producenci mebli i stolarnie
+      label_en: Furniture makers and joinery
+      value_weight: 0.8
+      osm: ['["craft"~"^(carpenter|joiner|cabinet_maker|upholsterer)$"]', '["shop"="furniture"]["craft"]']
+      overture: [furniture_manufacturer, carpenter, cabinet_maker, upholstery_shop]
+    manufacturing:
+      label_pl: Mała produkcja
+      label_en: Small manufacturing
+      value_weight: 0.75
+      approximate: true
+      osm: ['["craft"~"^(metal_construction|blacksmith|welder|sawmill)$"]', '["industrial"="factory"]["name"]', '["man_made"="works"]["name"]']
+      overture: [manufacturer, metal_fabricator, textile_manufacturer, plastic_manufacturer, glass_manufacturer]

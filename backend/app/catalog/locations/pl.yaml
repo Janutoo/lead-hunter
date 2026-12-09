@@ -1,0 +1,1733 @@
+# Miasta w Polsce: wszystkie z place=city oraz miasta (place=town) z co najmniej 20 tys. mieszkańców.
+# Źródło: OpenStreetMap (Overpass API), © OpenStreetMap contributors (ODbL), pobrano 2026-12-08.
+# Pogrupowane w interfejsie według województwa (pole region). smart_order = kolejność wg liczby ludności.
+country: PL
+locations:
+  - key: pl-bielawa
+    name: Bielawa
+    ascii_name: Bielawa
+    region: województwo dolnośląskie
+    lat: 50.68417
+    lon: 16.61183
+    radius_m: 3000
+    smart_order: 154
+  - key: pl-boleslawiec
+    name: Bolesławiec
+    ascii_name: Boleslawiec
+    region: województwo dolnośląskie
+    lat: 51.26303
+    lon: 15.5651
+    radius_m: 3000
+    smart_order: 117
+  - key: pl-dzierzoniow
+    name: Dzierżoniów
+    ascii_name: Dzierzoniow
+    region: województwo dolnośląskie
+    lat: 50.72819
+    lon: 16.65145
+    radius_m: 3000
+    smart_order: 143
+  - key: pl-glogow
+    name: Głogów
+    ascii_name: Glogow
+    region: województwo dolnośląskie
+    lat: 51.66342
+    lon: 16.08608
+    radius_m: 5000
+    smart_order: 58
+  - key: pl-jawor
+    name: Jawor
+    ascii_name: Jawor
+    region: województwo dolnośląskie
+    lat: 51.05047
+    lon: 16.1932
+    radius_m: 3000
+    smart_order: 197
+  - key: pl-jelenia-gora
+    name: Jelenia Góra
+    ascii_name: Jelenia Gora
+    region: województwo dolnośląskie
+    lat: 50.9031
+    lon: 15.73443
+    radius_m: 5000
+    smart_order: 45
+  - key: pl-klodzko
+    name: Kłodzko
+    ascii_name: Klodzko
+    region: województwo dolnośląskie
+    lat: 50.43865
+    lon: 16.65519
+    radius_m: 3000
+    smart_order: 172
+  - key: pl-legnica
+    name: Legnica
+    ascii_name: Legnica
+    region: województwo dolnośląskie
+    lat: 51.20816
+    lon: 16.16032
+    radius_m: 5000
+    smart_order: 38
+  - key: pl-luban
+    name: Lubań
+    ascii_name: Luban
+    region: województwo dolnośląskie
+    lat: 51.11809
+    lon: 15.28927
+    radius_m: 3000
+    smart_order: 215
+  - key: pl-lubin
+    name: Lubin
+    ascii_name: Lubin
+    region: województwo dolnośląskie
+    lat: 51.39745
+    lon: 16.20513
+    radius_m: 5000
+    smart_order: 50
+  - key: pl-nowa-ruda
+    name: Nowa Ruda
+    ascii_name: Nowa Ruda
+    region: województwo dolnośląskie
+    lat: 50.5792
+    lon: 16.50148
+    radius_m: 3000
+    smart_order: 203
+  - key: pl-olesnica
+    name: Oleśnica
+    ascii_name: Olesnica
+    region: województwo dolnośląskie
+    lat: 51.20953
+    lon: 17.38046
+    radius_m: 3000
+    smart_order: 124
+  - key: pl-olawa
+    name: Oława
+    ascii_name: Olawa
+    region: województwo dolnośląskie
+    lat: 50.94319
+    lon: 17.29571
+    radius_m: 3000
+    smart_order: 136
+  - key: pl-polkowice
+    name: Polkowice
+    ascii_name: Polkowice
+    region: województwo dolnośląskie
+    lat: 51.50393
+    lon: 16.07134
+    radius_m: 3000
+    smart_order: 194
+  - key: pl-walbrzych
+    name: Wałbrzych
+    ascii_name: Walbrzych
+    region: województwo dolnośląskie
+    lat: 50.76591
+    lon: 16.28254
+    radius_m: 5000
+    smart_order: 36
+  - key: pl-wroclaw
+    name: Wrocław
+    ascii_name: Wroclaw
+    region: województwo dolnośląskie
+    lat: 51.10898
+    lon: 17.03267
+    radius_m: 12000
+    smart_order: 2
+  - key: pl-zgorzelec
+    name: Zgorzelec
+    ascii_name: Zgorzelec
+    region: województwo dolnośląskie
+    lat: 51.1477
+    lon: 15.0079
+    radius_m: 3000
+    smart_order: 151
+  - key: pl-swidnica
+    name: Świdnica
+    ascii_name: Swidnica
+    region: województwo dolnośląskie
+    lat: 50.84248
+    lon: 16.48705
+    radius_m: 5000
+    smart_order: 78
+  - key: pl-swiebodzice
+    name: Świebodzice
+    ascii_name: Swiebodzice
+    region: województwo dolnośląskie
+    lat: 50.85957
+    lon: 16.31961
+    radius_m: 3000
+    smart_order: 189
+  - key: pl-brodnica
+    name: Brodnica
+    ascii_name: Brodnica
+    region: województwo kujawsko-pomorskie
+    lat: 53.25809
+    lon: 19.39936
+    radius_m: 3000
+    smart_order: 155
+  - key: pl-bydgoszcz
+    name: Bydgoszcz
+    ascii_name: Bydgoszcz
+    region: województwo kujawsko-pomorskie
+    lat: 53.12196
+    lon: 18.00025
+    radius_m: 8000
+    smart_order: 9
+  - key: pl-grudziadz
+    name: Grudziądz
+    ascii_name: Grudziadz
+    region: województwo kujawsko-pomorskie
+    lat: 53.48765
+    lon: 18.75577
+    radius_m: 5000
+    smart_order: 40
+  - key: pl-inowroclaw
+    name: Inowrocław
+    ascii_name: Inowroclaw
+    region: województwo kujawsko-pomorskie
+    lat: 52.79524
+    lon: 18.25956
+    radius_m: 5000
+    smart_order: 52
+  - key: pl-torun
+    name: Toruń
+    ascii_name: Torun
+    region: województwo kujawsko-pomorskie
+    lat: 53.01027
+    lon: 18.60481
+    radius_m: 8000
+    smart_order: 15
+  - key: pl-wloclawek
+    name: Włocławek
+    ascii_name: Wloclawek
+    region: województwo kujawsko-pomorskie
+    lat: 52.66039
+    lon: 19.07195
+    radius_m: 5000
+    smart_order: 35
+  - key: pl-swiecie
+    name: Świecie
+    ascii_name: Swiecie
+    region: województwo kujawsko-pomorskie
+    lat: 53.40725
+    lon: 18.44553
+    radius_m: 3000
+    smart_order: 176
+  - key: pl-biala-podlaska
+    name: Biała Podlaska
+    ascii_name: Biala Podlaska
+    region: województwo lubelskie
+    lat: 52.03384
+    lon: 23.11939
+    radius_m: 5000
+    smart_order: 76
+  - key: pl-bilgoraj
+    name: Biłgoraj
+    ascii_name: Bilgoraj
+    region: województwo lubelskie
+    lat: 50.54248
+    lon: 22.72093
+    radius_m: 3000
+    smart_order: 174
+  - key: pl-chelm
+    name: Chełm
+    ascii_name: Chelm
+    region: województwo lubelskie
+    lat: 51.13392
+    lon: 23.47115
+    radius_m: 5000
+    smart_order: 68
+  - key: pl-krasnik
+    name: Kraśnik
+    ascii_name: Krasnik
+    region: województwo lubelskie
+    lat: 50.92492
+    lon: 22.22921
+    radius_m: 3000
+    smart_order: 140
+  - key: pl-lubartow
+    name: Lubartów
+    ascii_name: Lubartow
+    region: województwo lubelskie
+    lat: 51.46605
+    lon: 22.60529
+    radius_m: 3000
+    smart_order: 209
+  - key: pl-lublin
+    name: Lublin
+    ascii_name: Lublin
+    region: województwo lubelskie
+    lat: 51.25056
+    lon: 22.5701
+    radius_m: 8000
+    smart_order: 8
+  - key: pl-pulawy
+    name: Puławy
+    ascii_name: Pulawy
+    region: województwo lubelskie
+    lat: 51.41717
+    lon: 21.97206
+    radius_m: 3000
+    smart_order: 92
+  - key: pl-zamosc
+    name: Zamość
+    ascii_name: Zamosc
+    region: województwo lubelskie
+    lat: 50.71709
+    lon: 23.25257
+    radius_m: 5000
+    smart_order: 67
+  - key: pl-lukow
+    name: Łuków
+    ascii_name: Lukow
+    region: województwo lubelskie
+    lat: 51.93008
+    lon: 22.37907
+    radius_m: 3000
+    smart_order: 161
+  - key: pl-swidnik
+    name: Świdnik
+    ascii_name: Swidnik
+    region: województwo lubelskie
+    lat: 51.22046
+    lon: 22.69986
+    radius_m: 3000
+    smart_order: 114
+  - key: pl-gorzow-wielkopolski
+    name: Gorzów Wielkopolski
+    ascii_name: Gorzow Wielkopolski
+    region: województwo lubuskie
+    lat: 52.73099
+    lon: 15.24005
+    radius_m: 5000
+    smart_order: 31
+  - key: pl-nowa-sol
+    name: Nowa Sól
+    ascii_name: Nowa Sol
+    region: województwo lubuskie
+    lat: 51.80196
+    lon: 15.71756
+    radius_m: 3000
+    smart_order: 119
+  - key: pl-zielona-gora
+    name: Zielona Góra
+    ascii_name: Zielona Gora
+    region: województwo lubuskie
+    lat: 51.93838
+    lon: 15.50504
+    radius_m: 5000
+    smart_order: 24
+  - key: pl-swiebodzin
+    name: Świebodzin
+    ascii_name: Swiebodzin
+    region: województwo lubuskie
+    lat: 52.24984
+    lon: 15.5325
+    radius_m: 3000
+    smart_order: 198
+  - key: pl-zagan
+    name: Żagań
+    ascii_name: Zagan
+    region: województwo lubuskie
+    lat: 51.61481
+    lon: 15.32037
+    radius_m: 3000
+    smart_order: 178
+  - key: pl-zary
+    name: Żary
+    ascii_name: Zary
+    region: województwo lubuskie
+    lat: 51.63852
+    lon: 15.14225
+    radius_m: 3000
+    smart_order: 123
+  - key: pl-ciechanow
+    name: Ciechanów
+    ascii_name: Ciechanow
+    region: województwo mazowieckie
+    lat: 52.88198
+    lon: 20.61915
+    radius_m: 3000
+    smart_order: 105
+  - key: pl-grodzisk-mazowiecki
+    name: Grodzisk Mazowiecki
+    ascii_name: Grodzisk Mazowiecki
+    region: województwo mazowieckie
+    lat: 52.10662
+    lon: 20.63134
+    radius_m: 3000
+    smart_order: 133
+  - key: pl-jozefow
+    name: Józefów
+    ascii_name: Jozefow
+    region: województwo mazowieckie
+    lat: 52.13611
+    lon: 21.23455
+    radius_m: 3000
+    smart_order: 205
+  - key: pl-kobylka
+    name: Kobyłka
+    ascii_name: Kobylka
+    region: województwo mazowieckie
+    lat: 52.33871
+    lon: 21.19653
+    radius_m: 3000
+    smart_order: 162
+  - key: pl-legionowo
+    name: Legionowo
+    ascii_name: Legionowo
+    region: województwo mazowieckie
+    lat: 52.39523
+    lon: 20.93083
+    radius_m: 5000
+    smart_order: 80
+  - key: pl-marki
+    name: Marki
+    ascii_name: Marki
+    region: województwo mazowieckie
+    lat: 52.32546
+    lon: 21.10547
+    radius_m: 3000
+    smart_order: 102
+  - key: pl-minsk-mazowiecki
+    name: Mińsk Mazowiecki
+    ascii_name: Minsk Mazowiecki
+    region: województwo mazowieckie
+    lat: 52.1812
+    lon: 21.55874
+    radius_m: 3000
+    smart_order: 107
+  - key: pl-mlawa
+    name: Mława
+    ascii_name: Mlawa
+    region: województwo mazowieckie
+    lat: 53.11162
+    lon: 20.38317
+    radius_m: 3000
+    smart_order: 145
+  - key: pl-nowy-dwor-mazowiecki
+    name: Nowy Dwór Mazowiecki
+    ascii_name: Nowy Dwor Mazowiecki
+    region: województwo mazowieckie
+    lat: 52.43065
+    lon: 20.71547
+    radius_m: 3000
+    smart_order: 158
+  - key: pl-ostroleka
+    name: Ostrołęka
+    ascii_name: Ostroleka
+    region: województwo mazowieckie
+    lat: 53.08431
+    lon: 21.56686
+    radius_m: 3000
+    smart_order: 85
+  - key: pl-ostrow-mazowiecka
+    name: Ostrów Mazowiecka
+    ascii_name: Ostrow Mazowiecka
+    region: województwo mazowieckie
+    lat: 52.80004
+    lon: 21.89764
+    radius_m: 3000
+    smart_order: 192
+  - key: pl-otwock
+    name: Otwock
+    ascii_name: Otwock
+    region: województwo mazowieckie
+    lat: 52.10412
+    lon: 21.26811
+    radius_m: 3000
+    smart_order: 95
+  - key: pl-piaseczno
+    name: Piaseczno
+    ascii_name: Piaseczno
+    region: województwo mazowieckie
+    lat: 52.07474
+    lon: 21.02709
+    radius_m: 5000
+    smart_order: 82
+  - key: pl-piastow
+    name: Piastów
+    ascii_name: Piastow
+    region: województwo mazowieckie
+    lat: 52.18126
+    lon: 20.84159
+    radius_m: 3000
+    smart_order: 201
+  - key: pl-pruszkow
+    name: Pruszków
+    ascii_name: Pruszkow
+    region: województwo mazowieckie
+    lat: 52.16261
+    lon: 20.80802
+    radius_m: 5000
+    smart_order: 57
+  - key: pl-plock
+    name: Płock
+    ascii_name: Plock
+    region: województwo mazowieckie
+    lat: 52.54645
+    lon: 19.70086
+    radius_m: 5000
+    smart_order: 30
+  - key: pl-plonsk
+    name: Płońsk
+    ascii_name: Plonsk
+    region: województwo mazowieckie
+    lat: 52.62266
+    lon: 20.37051
+    radius_m: 3000
+    smart_order: 193
+  - key: pl-radom
+    name: Radom
+    ascii_name: Radom
+    region: województwo mazowieckie
+    lat: 51.40226
+    lon: 21.15415
+    radius_m: 8000
+    smart_order: 14
+  - key: pl-siedlce
+    name: Siedlce
+    ascii_name: Siedlce
+    region: województwo mazowieckie
+    lat: 52.16638
+    lon: 22.27651
+    radius_m: 5000
+    smart_order: 46
+  - key: pl-sochaczew
+    name: Sochaczew
+    ascii_name: Sochaczew
+    region: województwo mazowieckie
+    lat: 52.22966
+    lon: 20.23794
+    radius_m: 3000
+    smart_order: 130
+  - key: pl-sulejowek
+    name: Sulejówek
+    ascii_name: Sulejowek
+    region: województwo mazowieckie
+    lat: 52.24339
+    lon: 21.27771
+    radius_m: 3000
+    smart_order: 204
+  - key: pl-warszawa
+    name: Warszawa
+    ascii_name: Warszawa
+    region: województwo mazowieckie
+    lat: 52.23196
+    lon: 21.00672
+    radius_m: 12000
+    smart_order: 1
+  - key: pl-wolomin
+    name: Wołomin
+    ascii_name: Wolomin
+    region: województwo mazowieckie
+    lat: 52.34687
+    lon: 21.24202
+    radius_m: 3000
+    smart_order: 121
+  - key: pl-wyszkow
+    name: Wyszków
+    ascii_name: Wyszkow
+    region: województwo mazowieckie
+    lat: 52.5928
+    lon: 21.45846
+    radius_m: 3000
+    smart_order: 168
+  - key: pl-zabki
+    name: Ząbki
+    ascii_name: Zabki
+    region: województwo mazowieckie
+    lat: 52.2935
+    lon: 21.11574
+    radius_m: 3000
+    smart_order: 99
+  - key: pl-zyrardow
+    name: Żyrardów
+    ascii_name: Zyrardow
+    region: województwo mazowieckie
+    lat: 52.05433
+    lon: 20.4435
+    radius_m: 3000
+    smart_order: 110
+  - key: pl-bochnia
+    name: Bochnia
+    ascii_name: Bochnia
+    region: województwo małopolskie
+    lat: 49.96936
+    lon: 20.43054
+    radius_m: 3000
+    smart_order: 153
+  - key: pl-chrzanow
+    name: Chrzanów
+    ascii_name: Chrzanow
+    region: województwo małopolskie
+    lat: 50.14119
+    lon: 19.40285
+    radius_m: 3000
+    smart_order: 127
+  - key: pl-gorlice
+    name: Gorlice
+    ascii_name: Gorlice
+    region: województwo małopolskie
+    lat: 49.65829
+    lon: 21.15938
+    radius_m: 3000
+    smart_order: 167
+  - key: pl-krakow
+    name: Kraków
+    ascii_name: Krakow
+    region: województwo małopolskie
+    lat: 50.06195
+    lon: 19.93686
+    radius_m: 12000
+    smart_order: 3
+  - key: pl-nowy-sacz
+    name: Nowy Sącz
+    ascii_name: Nowy Sacz
+    region: województwo małopolskie
+    lat: 49.62492
+    lon: 20.69135
+    radius_m: 5000
+    smart_order: 44
+  - key: pl-nowy-targ
+    name: Nowy Targ
+    ascii_name: Nowy Targ
+    region: województwo małopolskie
+    lat: 49.48182
+    lon: 20.03054
+    radius_m: 3000
+    smart_order: 135
+  - key: pl-olkusz
+    name: Olkusz
+    ascii_name: Olkusz
+    region: województwo małopolskie
+    lat: 50.27882
+    lon: 19.55963
+    radius_m: 3000
+    smart_order: 134
+  - key: pl-oswiecim
+    name: Oświęcim
+    ascii_name: Oswiecim
+    region: województwo małopolskie
+    lat: 50.03824
+    lon: 19.22141
+    radius_m: 3000
+    smart_order: 118
+  - key: pl-skawina
+    name: Skawina
+    ascii_name: Skawina
+    region: województwo małopolskie
+    lat: 49.97475
+    lon: 19.82657
+    radius_m: 3000
+    smart_order: 180
+  - key: pl-tarnow
+    name: Tarnów
+    ascii_name: Tarnow
+    region: województwo małopolskie
+    lat: 50.01238
+    lon: 20.98807
+    radius_m: 5000
+    smart_order: 33
+  - key: pl-wieliczka
+    name: Wieliczka
+    ascii_name: Wieliczka
+    region: województwo małopolskie
+    lat: 49.98238
+    lon: 20.06021
+    radius_m: 3000
+    smart_order: 165
+  - key: pl-zakopane
+    name: Zakopane
+    ascii_name: Zakopane
+    region: województwo małopolskie
+    lat: 49.29691
+    lon: 19.95048
+    radius_m: 3000
+    smart_order: 171
+  - key: pl-brzeg
+    name: Brzeg
+    ascii_name: Brzeg
+    region: województwo opolskie
+    lat: 50.86149
+    lon: 17.4705
+    radius_m: 3000
+    smart_order: 129
+  - key: pl-kluczbork
+    name: Kluczbork
+    ascii_name: Kluczbork
+    region: województwo opolskie
+    lat: 50.97307
+    lon: 18.21401
+    radius_m: 3000
+    smart_order: 186
+  - key: pl-kedzierzyn-kozle
+    name: Kędzierzyn-Koźle
+    ascii_name: Kedzierzyn-Kozle
+    region: województwo opolskie
+    lat: 50.34488
+    lon: 18.21096
+    radius_m: 5000
+    smart_order: 74
+  - key: pl-nysa
+    name: Nysa
+    ascii_name: Nysa
+    region: województwo opolskie
+    lat: 50.4738
+    lon: 17.33247
+    radius_m: 3000
+    smart_order: 103
+  - key: pl-opole
+    name: Opole
+    ascii_name: Opole
+    region: województwo opolskie
+    lat: 50.66682
+    lon: 17.92364
+    radius_m: 5000
+    smart_order: 27
+  - key: pl-debica
+    name: Dębica
+    ascii_name: Debica
+    region: województwo podkarpackie
+    lat: 50.05146
+    lon: 21.41048
+    radius_m: 3000
+    smart_order: 97
+  - key: pl-jaroslaw
+    name: Jarosław
+    ascii_name: Jaroslaw
+    region: województwo podkarpackie
+    lat: 50.0159
+    lon: 22.67966
+    radius_m: 3000
+    smart_order: 122
+  - key: pl-jaslo
+    name: Jasło
+    ascii_name: Jaslo
+    region: województwo podkarpackie
+    lat: 49.74705
+    lon: 21.47431
+    radius_m: 3000
+    smart_order: 132
+  - key: pl-krosno
+    name: Krosno
+    ascii_name: Krosno
+    region: województwo podkarpackie
+    lat: 49.6938
+    lon: 21.76515
+    radius_m: 3000
+    smart_order: 93
+  - key: pl-mielec
+    name: Mielec
+    ascii_name: Mielec
+    region: województwo podkarpackie
+    lat: 50.28954
+    lon: 21.42295
+    radius_m: 5000
+    smart_order: 71
+  - key: pl-przemysl
+    name: Przemyśl
+    ascii_name: Przemysl
+    region: województwo podkarpackie
+    lat: 49.78227
+    lon: 22.77497
+    radius_m: 5000
+    smart_order: 70
+  - key: pl-rzeszow
+    name: Rzeszów
+    ascii_name: Rzeszow
+    region: województwo podkarpackie
+    lat: 50.03745
+    lon: 22.00472
+    radius_m: 8000
+    smart_order: 16
+  - key: pl-sanok
+    name: Sanok
+    ascii_name: Sanok
+    region: województwo podkarpackie
+    lat: 49.56091
+    lon: 22.20703
+    radius_m: 3000
+    smart_order: 125
+  - key: pl-stalowa-wola
+    name: Stalowa Wola
+    ascii_name: Stalowa Wola
+    region: województwo podkarpackie
+    lat: 50.56531
+    lon: 22.06441
+    radius_m: 5000
+    smart_order: 73
+  - key: pl-tarnobrzeg
+    name: Tarnobrzeg
+    ascii_name: Tarnobrzeg
+    region: województwo podkarpackie
+    lat: 50.57293
+    lon: 21.67917
+    radius_m: 3000
+    smart_order: 94
+  - key: pl-augustow
+    name: Augustów
+    ascii_name: Augustow
+    region: województwo podlaskie
+    lat: 53.84373
+    lon: 22.98024
+    radius_m: 3000
+    smart_order: 150
+  - key: pl-bialystok
+    name: Białystok
+    ascii_name: Bialystok
+    region: województwo podlaskie
+    lat: 53.1324
+    lon: 23.15917
+    radius_m: 8000
+    smart_order: 10
+  - key: pl-bielsk-podlaski
+    name: Bielsk Podlaski
+    ascii_name: Bielsk Podlaski
+    region: województwo podlaskie
+    lat: 52.76876
+    lon: 23.19256
+    radius_m: 3000
+    smart_order: 177
+  - key: pl-grajewo
+    name: Grajewo
+    ascii_name: Grajewo
+    region: województwo podlaskie
+    lat: 53.64698
+    lon: 22.45486
+    radius_m: 3000
+    smart_order: 199
+  - key: pl-suwalki
+    name: Suwałki
+    ascii_name: Suwalki
+    region: województwo podlaskie
+    lat: 54.09906
+    lon: 22.92794
+    radius_m: 5000
+    smart_order: 53
+  - key: pl-zambrow
+    name: Zambrów
+    ascii_name: Zambrow
+    region: województwo podlaskie
+    lat: 52.98552
+    lon: 22.24117
+    radius_m: 3000
+    smart_order: 200
+  - key: pl-lomza
+    name: Łomża
+    ascii_name: Lomza
+    region: województwo podlaskie
+    lat: 53.17507
+    lon: 22.07276
+    radius_m: 5000
+    smart_order: 65
+  - key: pl-chojnice
+    name: Chojnice
+    ascii_name: Chojnice
+    region: województwo pomorskie
+    lat: 53.69529
+    lon: 17.5615
+    radius_m: 3000
+    smart_order: 111
+  - key: pl-gdansk
+    name: Gdańsk
+    ascii_name: Gdansk
+    region: województwo pomorskie
+    lat: 54.34829
+    lon: 18.65402
+    radius_m: 8000
+    smart_order: 6
+  - key: pl-gdynia
+    name: Gdynia
+    ascii_name: Gdynia
+    region: województwo pomorskie
+    lat: 54.5165
+    lon: 18.54027
+    radius_m: 8000
+    smart_order: 12
+  - key: pl-koscierzyna
+    name: Kościerzyna
+    ascii_name: Koscierzyna
+    region: województwo pomorskie
+    lat: 54.12102
+    lon: 17.97817
+    radius_m: 3000
+    smart_order: 183
+  - key: pl-kwidzyn
+    name: Kwidzyn
+    ascii_name: Kwidzyn
+    region: województwo pomorskie
+    lat: 53.73358
+    lon: 18.93192
+    radius_m: 3000
+    smart_order: 115
+  - key: pl-lebork
+    name: Lębork
+    ascii_name: Lebork
+    region: województwo pomorskie
+    lat: 54.53915
+    lon: 17.74723
+    radius_m: 3000
+    smart_order: 128
+  - key: pl-malbork
+    name: Malbork
+    ascii_name: Malbork
+    region: województwo pomorskie
+    lat: 54.03584
+    lon: 19.03685
+    radius_m: 3000
+    smart_order: 116
+  - key: pl-pruszcz-gdanski
+    name: Pruszcz Gdański
+    ascii_name: Pruszcz Gdanski
+    region: województwo pomorskie
+    lat: 54.26085
+    lon: 18.64619
+    radius_m: 3000
+    smart_order: 144
+  - key: pl-reda
+    name: Reda
+    ascii_name: Reda
+    region: województwo pomorskie
+    lat: 54.60433
+    lon: 18.35052
+    radius_m: 3000
+    smart_order: 160
+  - key: pl-rumia
+    name: Rumia
+    ascii_name: Rumia
+    region: województwo pomorskie
+    lat: 54.57013
+    lon: 18.39273
+    radius_m: 5000
+    smart_order: 83
+  - key: pl-sopot
+    name: Sopot
+    ascii_name: Sopot
+    region: województwo pomorskie
+    lat: 54.44479
+    lon: 18.56849
+    radius_m: 3000
+    smart_order: 138
+  - key: pl-starogard-gdanski
+    name: Starogard Gdański
+    ascii_name: Starogard Gdanski
+    region: województwo pomorskie
+    lat: 53.96718
+    lon: 18.53211
+    radius_m: 3000
+    smart_order: 90
+  - key: pl-slupsk
+    name: Słupsk
+    ascii_name: Slupsk
+    region: województwo pomorskie
+    lat: 54.46493
+    lon: 17.02807
+    radius_m: 5000
+    smart_order: 42
+  - key: pl-tczew
+    name: Tczew
+    ascii_name: Tczew
+    region: województwo pomorskie
+    lat: 54.08658
+    lon: 18.79362
+    radius_m: 5000
+    smart_order: 72
+  - key: pl-wejherowo
+    name: Wejherowo
+    ascii_name: Wejherowo
+    region: województwo pomorskie
+    lat: 54.60263
+    lon: 18.24793
+    radius_m: 3000
+    smart_order: 87
+  - key: pl-bartoszyce
+    name: Bartoszyce
+    ascii_name: Bartoszyce
+    region: województwo warmińsko-mazurskie
+    lat: 54.25237
+    lon: 20.81437
+    radius_m: 3000
+    smart_order: 188
+  - key: pl-dzialdowo
+    name: Działdowo
+    ascii_name: Dzialdowo
+    region: województwo warmińsko-mazurskie
+    lat: 53.23465
+    lon: 20.18178
+    radius_m: 3000
+    smart_order: 208
+  - key: pl-elblag
+    name: Elbląg
+    ascii_name: Elblag
+    region: województwo warmińsko-mazurskie
+    lat: 54.15587
+    lon: 19.40446
+    radius_m: 5000
+    smart_order: 29
+  - key: pl-elk
+    name: Ełk
+    ascii_name: Elk
+    region: województwo warmińsko-mazurskie
+    lat: 53.82483
+    lon: 22.36158
+    radius_m: 5000
+    smart_order: 66
+  - key: pl-gizycko
+    name: Giżycko
+    ascii_name: Gizycko
+    region: województwo warmińsko-mazurskie
+    lat: 54.04009
+    lon: 21.77131
+    radius_m: 3000
+    smart_order: 159
+  - key: pl-ilawa
+    name: Iława
+    ascii_name: Ilawa
+    region: województwo warmińsko-mazurskie
+    lat: 53.59761
+    lon: 19.56122
+    radius_m: 3000
+    smart_order: 139
+  - key: pl-ketrzyn
+    name: Kętrzyn
+    ascii_name: Ketrzyn
+    region: województwo warmińsko-mazurskie
+    lat: 54.07642
+    lon: 21.37526
+    radius_m: 3000
+    smart_order: 169
+  - key: pl-mragowo
+    name: Mrągowo
+    ascii_name: Mragowo
+    region: województwo warmińsko-mazurskie
+    lat: 53.86607
+    lon: 21.30458
+    radius_m: 3000
+    smart_order: 202
+  - key: pl-olsztyn
+    name: Olsztyn
+    ascii_name: Olsztyn
+    region: województwo warmińsko-mazurskie
+    lat: 53.77668
+    lon: 20.47651
+    radius_m: 8000
+    smart_order: 19
+  - key: pl-ostroda
+    name: Ostróda
+    ascii_name: Ostroda
+    region: województwo warmińsko-mazurskie
+    lat: 53.70285
+    lon: 19.9623
+    radius_m: 3000
+    smart_order: 141
+  - key: pl-szczytno
+    name: Szczytno
+    ascii_name: Szczytno
+    region: województwo warmińsko-mazurskie
+    lat: 53.56549
+    lon: 20.99159
+    radius_m: 3000
+    smart_order: 187
+  - key: pl-gniezno
+    name: Gniezno
+    ascii_name: Gniezno
+    region: województwo wielkopolskie
+    lat: 52.53597
+    lon: 17.59589
+    radius_m: 5000
+    smart_order: 56
+  - key: pl-gostyn
+    name: Gostyń
+    ascii_name: Gostyn
+    region: województwo wielkopolskie
+    lat: 51.87786
+    lon: 17.01676
+    radius_m: 3000
+    smart_order: 214
+  - key: pl-jarocin
+    name: Jarocin
+    ascii_name: Jarocin
+    region: województwo wielkopolskie
+    lat: 51.97392
+    lon: 17.50113
+    radius_m: 3000
+    smart_order: 166
+  - key: pl-kalisz
+    name: Kalisz
+    ascii_name: Kalisz
+    region: województwo wielkopolskie
+    lat: 51.76248
+    lon: 18.08954
+    radius_m: 5000
+    smart_order: 39
+  - key: pl-konin
+    name: Konin
+    ascii_name: Konin
+    region: województwo wielkopolskie
+    lat: 52.23019
+    lon: 18.25211
+    radius_m: 5000
+    smart_order: 51
+  - key: pl-kolo
+    name: Koło
+    ascii_name: Kolo
+    region: województwo wielkopolskie
+    lat: 52.20199
+    lon: 18.63599
+    radius_m: 3000
+    smart_order: 210
+  - key: pl-koscian
+    name: Kościan
+    ascii_name: Koscian
+    region: województwo wielkopolskie
+    lat: 52.08633
+    lon: 16.645
+    radius_m: 3000
+    smart_order: 182
+  - key: pl-krotoszyn
+    name: Krotoszyn
+    ascii_name: Krotoszyn
+    region: województwo wielkopolskie
+    lat: 51.69593
+    lon: 17.43742
+    radius_m: 3000
+    smart_order: 157
+  - key: pl-leszno
+    name: Leszno
+    ascii_name: Leszno
+    region: województwo wielkopolskie
+    lat: 51.84365
+    lon: 16.57441
+    radius_m: 5000
+    smart_order: 62
+  - key: pl-lubon
+    name: Luboń
+    ascii_name: Lubon
+    region: województwo wielkopolskie
+    lat: 52.34582
+    lon: 16.87848
+    radius_m: 3000
+    smart_order: 137
+  - key: pl-ostrow-wielkopolski
+    name: Ostrów Wielkopolski
+    ascii_name: Ostrow Wielkopolski
+    region: województwo wielkopolskie
+    lat: 51.6495
+    lon: 17.81671
+    radius_m: 5000
+    smart_order: 48
+  - key: pl-pila
+    name: Piła
+    ascii_name: Pila
+    region: województwo wielkopolskie
+    lat: 53.15113
+    lon: 16.73803
+    radius_m: 5000
+    smart_order: 47
+  - key: pl-poznan
+    name: Poznań
+    ascii_name: Poznan
+    region: województwo wielkopolskie
+    lat: 52.40827
+    lon: 16.93352
+    radius_m: 12000
+    smart_order: 5
+  - key: pl-rawicz
+    name: Rawicz
+    ascii_name: Rawicz
+    region: województwo wielkopolskie
+    lat: 51.61016
+    lon: 16.85837
+    radius_m: 3000
+    smart_order: 211
+  - key: pl-swarzedz
+    name: Swarzędz
+    ascii_name: Swarzedz
+    region: województwo wielkopolskie
+    lat: 52.41037
+    lon: 17.0771
+    radius_m: 3000
+    smart_order: 152
+  - key: pl-trzcianka
+    name: Trzcianka
+    ascii_name: Trzcianka
+    region: województwo wielkopolskie
+    lat: 53.04176
+    lon: 16.46148
+    radius_m: 3000
+    smart_order: 216
+  - key: pl-turek
+    name: Turek
+    ascii_name: Turek
+    region: województwo wielkopolskie
+    lat: 52.01595
+    lon: 18.50191
+    radius_m: 3000
+    smart_order: 175
+  - key: pl-wrzesnia
+    name: Września
+    ascii_name: Wrzesnia
+    region: województwo wielkopolskie
+    lat: 52.32507
+    lon: 17.56523
+    radius_m: 3000
+    smart_order: 142
+  - key: pl-wagrowiec
+    name: Wągrowiec
+    ascii_name: Wagrowiec
+    region: województwo wielkopolskie
+    lat: 52.80718
+    lon: 17.19732
+    radius_m: 3000
+    smart_order: 170
+  - key: pl-srem
+    name: Śrem
+    ascii_name: Srem
+    region: województwo wielkopolskie
+    lat: 52.09087
+    lon: 17.01701
+    radius_m: 3000
+    smart_order: 156
+  - key: pl-sroda-wielkopolska
+    name: Środa Wielkopolska
+    ascii_name: Sroda Wielkopolska
+    region: województwo wielkopolskie
+    lat: 52.22843
+    lon: 17.27783
+    radius_m: 3000
+    smart_order: 179
+  - key: pl-bialogard
+    name: Białogard
+    ascii_name: Bialogard
+    region: województwo zachodniopomorskie
+    lat: 54.00644
+    lon: 15.9871
+    radius_m: 3000
+    smart_order: 185
+  - key: pl-goleniow
+    name: Goleniów
+    ascii_name: Goleniow
+    region: województwo zachodniopomorskie
+    lat: 53.56569
+    lon: 14.82993
+    radius_m: 3000
+    smart_order: 190
+  - key: pl-gryfino
+    name: Gryfino
+    ascii_name: Gryfino
+    region: województwo zachodniopomorskie
+    lat: 53.25359
+    lon: 14.49242
+    radius_m: 3000
+    smart_order: 212
+  - key: pl-koszalin
+    name: Koszalin
+    ascii_name: Koszalin
+    region: województwo zachodniopomorskie
+    lat: 54.19092
+    lon: 16.17707
+    radius_m: 5000
+    smart_order: 34
+  - key: pl-kolobrzeg
+    name: Kołobrzeg
+    ascii_name: Kolobrzeg
+    region: województwo zachodniopomorskie
+    lat: 54.17596
+    lon: 15.57642
+    radius_m: 3000
+    smart_order: 100
+  - key: pl-police
+    name: Police
+    ascii_name: Police
+    region: województwo zachodniopomorskie
+    lat: 53.54864
+    lon: 14.56574
+    radius_m: 3000
+    smart_order: 146
+  - key: pl-stargard
+    name: Stargard
+    ascii_name: Stargard
+    region: województwo zachodniopomorskie
+    lat: 53.33799
+    lon: 15.03505
+    radius_m: 5000
+    smart_order: 55
+  - key: pl-szczecin
+    name: Szczecin
+    ascii_name: Szczecin
+    region: województwo zachodniopomorskie
+    lat: 53.43018
+    lon: 14.55096
+    radius_m: 8000
+    smart_order: 7
+  - key: pl-szczecinek
+    name: Szczecinek
+    ascii_name: Szczecinek
+    region: województwo zachodniopomorskie
+    lat: 53.70802
+    lon: 16.69439
+    radius_m: 3000
+    smart_order: 113
+  - key: pl-walcz
+    name: Wałcz
+    ascii_name: Walcz
+    region: województwo zachodniopomorskie
+    lat: 53.26975
+    lon: 16.46707
+    radius_m: 3000
+    smart_order: 181
+  - key: pl-swinoujscie
+    name: Świnoujście
+    ascii_name: Swinoujscie
+    region: województwo zachodniopomorskie
+    lat: 53.90975
+    lon: 14.25107
+    radius_m: 3000
+    smart_order: 112
+  - key: pl-aleksandrow-lodzki
+    name: Aleksandrów Łódzki
+    ascii_name: Aleksandrow Lodzki
+    region: województwo łódzkie
+    lat: 51.81965
+    lon: 19.30354
+    radius_m: 3000
+    smart_order: 191
+  - key: pl-belchatow
+    name: Bełchatów
+    ascii_name: Belchatow
+    region: województwo łódzkie
+    lat: 51.36673
+    lon: 19.36946
+    radius_m: 5000
+    smart_order: 79
+  - key: pl-kutno
+    name: Kutno
+    ascii_name: Kutno
+    region: województwo łódzkie
+    lat: 52.23176
+    lon: 19.35702
+    radius_m: 3000
+    smart_order: 101
+  - key: pl-pabianice
+    name: Pabianice
+    ascii_name: Pabianice
+    region: województwo łódzkie
+    lat: 51.66399
+    lon: 19.3535
+    radius_m: 5000
+    smart_order: 59
+  - key: pl-piotrkow-trybunalski
+    name: Piotrków Trybunalski
+    ascii_name: Piotrkow Trybunalski
+    region: województwo łódzkie
+    lat: 51.40826
+    lon: 19.69617
+    radius_m: 5000
+    smart_order: 54
+  - key: pl-radomsko
+    name: Radomsko
+    ascii_name: Radomsko
+    region: województwo łódzkie
+    lat: 51.06748
+    lon: 19.44461
+    radius_m: 3000
+    smart_order: 96
+  - key: pl-sieradz
+    name: Sieradz
+    ascii_name: Sieradz
+    region: województwo łódzkie
+    lat: 51.59425
+    lon: 18.73788
+    radius_m: 3000
+    smart_order: 108
+  - key: pl-skierniewice
+    name: Skierniewice
+    ascii_name: Skierniewice
+    region: województwo łódzkie
+    lat: 51.95686
+    lon: 20.143
+    radius_m: 3000
+    smart_order: 89
+  - key: pl-tomaszow-mazowiecki
+    name: Tomaszów Mazowiecki
+    ascii_name: Tomaszow Mazowiecki
+    region: województwo łódzkie
+    lat: 51.53169
+    lon: 20.00842
+    radius_m: 5000
+    smart_order: 69
+  - key: pl-wielun
+    name: Wieluń
+    ascii_name: Wielun
+    region: województwo łódzkie
+    lat: 51.22045
+    lon: 18.5701
+    radius_m: 3000
+    smart_order: 213
+  - key: pl-zdunska-wola
+    name: Zduńska Wola
+    ascii_name: Zdunska Wola
+    region: województwo łódzkie
+    lat: 51.60286
+    lon: 18.93332
+    radius_m: 3000
+    smart_order: 109
+  - key: pl-zgierz
+    name: Zgierz
+    ascii_name: Zgierz
+    region: województwo łódzkie
+    lat: 51.85608
+    lon: 19.40522
+    radius_m: 5000
+    smart_order: 77
+  - key: pl-lowicz
+    name: Łowicz
+    ascii_name: Lowicz
+    region: województwo łódzkie
+    lat: 52.10768
+    lon: 19.94479
+    radius_m: 3000
+    smart_order: 164
+  - key: pl-lodz
+    name: Łódź
+    ascii_name: Lodz
+    region: województwo łódzkie
+    lat: 51.76873
+    lon: 19.45699
+    radius_m: 12000
+    smart_order: 4
+  - key: pl-bielsko-biala
+    name: Bielsko-Biała
+    ascii_name: Bielsko-Biala
+    region: województwo śląskie
+    lat: 49.82212
+    lon: 19.04489
+    radius_m: 8000
+    smart_order: 20
+  - key: pl-bytom
+    name: Bytom
+    ascii_name: Bytom
+    region: województwo śląskie
+    lat: 50.34704
+    lon: 18.92319
+    radius_m: 5000
+    smart_order: 23
+  - key: pl-bedzin
+    name: Będzin
+    ascii_name: Bedzin
+    region: województwo śląskie
+    lat: 50.32308
+    lon: 19.13222
+    radius_m: 5000
+    smart_order: 75
+  - key: pl-chorzow
+    name: Chorzów
+    ascii_name: Chorzow
+    region: województwo śląskie
+    lat: 50.29788
+    lon: 18.95445
+    radius_m: 5000
+    smart_order: 37
+  - key: pl-cieszyn
+    name: Cieszyn
+    ascii_name: Cieszyn
+    region: województwo śląskie
+    lat: 49.74886
+    lon: 18.63343
+    radius_m: 3000
+    smart_order: 131
+  - key: pl-czechowice-dziedzice
+    name: Czechowice-Dziedzice
+    ascii_name: Czechowice-Dziedzice
+    region: województwo śląskie
+    lat: 49.91121
+    lon: 19.00756
+    radius_m: 3000
+    smart_order: 126
+  - key: pl-czeladz
+    name: Czeladź
+    ascii_name: Czeladz
+    region: województwo śląskie
+    lat: 50.31846
+    lon: 19.07366
+    radius_m: 3000
+    smart_order: 149
+  - key: pl-czerwionka-leszczyny
+    name: Czerwionka-Leszczyny
+    ascii_name: Czerwionka-Leszczyny
+    region: województwo śląskie
+    lat: 50.15606
+    lon: 18.66183
+    radius_m: 3000
+    smart_order: 163
+  - key: pl-czestochowa
+    name: Częstochowa
+    ascii_name: Czestochowa
+    region: województwo śląskie
+    lat: 50.81205
+    lon: 19.11321
+    radius_m: 8000
+    smart_order: 13
+  - key: pl-dabrowa-gornicza
+    name: Dąbrowa Górnicza
+    ascii_name: Dabrowa Gornicza
+    region: województwo śląskie
+    lat: 50.33087
+    lon: 19.20789
+    radius_m: 5000
+    smart_order: 32
+  - key: pl-gliwice
+    name: Gliwice
+    ascii_name: Gliwice
+    region: województwo śląskie
+    lat: 50.29411
+    lon: 18.66573
+    radius_m: 8000
+    smart_order: 21
+  - key: pl-jastrzebie-zdroj
+    name: Jastrzębie-Zdrój
+    ascii_name: Jastrzebie-Zdroj
+    region: województwo śląskie
+    lat: 49.95191
+    lon: 18.60236
+    radius_m: 5000
+    smart_order: 43
+  - key: pl-jaworzno
+    name: Jaworzno
+    ascii_name: Jaworzno
+    region: województwo śląskie
+    lat: 50.20344
+    lon: 19.27216
+    radius_m: 5000
+    smart_order: 41
+  - key: pl-katowice
+    name: Katowice
+    ascii_name: Katowice
+    region: województwo śląskie
+    lat: 50.2599
+    lon: 19.02159
+    radius_m: 8000
+    smart_order: 11
+  - key: pl-knurow
+    name: Knurów
+    ascii_name: Knurow
+    region: województwo śląskie
+    lat: 50.22165
+    lon: 18.67066
+    radius_m: 3000
+    smart_order: 120
+  - key: pl-lubliniec
+    name: Lubliniec
+    ascii_name: Lubliniec
+    region: województwo śląskie
+    lat: 50.66902
+    lon: 18.68256
+    radius_m: 3000
+    smart_order: 184
+  - key: pl-mikolow
+    name: Mikołów
+    ascii_name: Mikolow
+    region: województwo śląskie
+    lat: 50.16918
+    lon: 18.90442
+    radius_m: 3000
+    smart_order: 104
+  - key: pl-myszkow
+    name: Myszków
+    ascii_name: Myszkow
+    region: województwo śląskie
+    lat: 50.57365
+    lon: 19.32194
+    radius_m: 3000
+    smart_order: 148
+  - key: pl-myslowice
+    name: Mysłowice
+    ascii_name: Myslowice
+    region: województwo śląskie
+    lat: 50.24147
+    lon: 19.14145
+    radius_m: 5000
+    smart_order: 49
+  - key: pl-orzesze
+    name: Orzesze
+    ascii_name: Orzesze
+    region: województwo śląskie
+    lat: 50.14389
+    lon: 18.77557
+    radius_m: 3000
+    smart_order: 195
+  - key: pl-piekary-slaskie
+    name: Piekary Śląskie
+    ascii_name: Piekary Slaskie
+    region: województwo śląskie
+    lat: 50.38403
+    lon: 18.94564
+    radius_m: 5000
+    smart_order: 81
+  - key: pl-pszczyna
+    name: Pszczyna
+    ascii_name: Pszczyna
+    region: województwo śląskie
+    lat: 49.97781
+    lon: 18.94237
+    radius_m: 3000
+    smart_order: 173
+  - key: pl-raciborz
+    name: Racibórz
+    ascii_name: Raciborz
+    region: województwo śląskie
+    lat: 50.09173
+    lon: 18.21968
+    radius_m: 5000
+    smart_order: 84
+  - key: pl-ruda-slaska
+    name: Ruda Śląska
+    ascii_name: Ruda Slaska
+    region: województwo śląskie
+    lat: 50.2858
+    lon: 18.87479
+    radius_m: 5000
+    smart_order: 26
+  - key: pl-rybnik
+    name: Rybnik
+    ascii_name: Rybnik
+    region: województwo śląskie
+    lat: 50.09558
+    lon: 18.54199
+    radius_m: 5000
+    smart_order: 25
+  - key: pl-rydultowy
+    name: Rydułtowy
+    ascii_name: Rydultowy
+    region: województwo śląskie
+    lat: 50.05844
+    lon: 18.41718
+    radius_m: 3000
+    smart_order: 207
+  - key: pl-siemianowice-slaskie
+    name: Siemianowice Śląskie
+    ascii_name: Siemianowice Slaskie
+    region: województwo śląskie
+    lat: 50.3052
+    lon: 19.02756
+    radius_m: 5000
+    smart_order: 60
+  - key: pl-sosnowiec
+    name: Sosnowiec
+    ascii_name: Sosnowiec
+    region: województwo śląskie
+    lat: 50.27808
+    lon: 19.13429
+    radius_m: 8000
+    smart_order: 17
+  - key: pl-tarnowskie-gory
+    name: Tarnowskie Góry
+    ascii_name: Tarnowskie Gory
+    region: województwo śląskie
+    lat: 50.44452
+    lon: 18.85548
+    radius_m: 5000
+    smart_order: 63
+  - key: pl-tychy
+    name: Tychy
+    ascii_name: Tychy
+    region: województwo śląskie
+    lat: 50.1144
+    lon: 18.99659
+    radius_m: 5000
+    smart_order: 28
+  - key: pl-wodzislaw-slaski
+    name: Wodzisław Śląski
+    ascii_name: Wodzislaw Slaski
+    region: województwo śląskie
+    lat: 50.00241
+    lon: 18.46304
+    radius_m: 3000
+    smart_order: 91
+  - key: pl-zabrze
+    name: Zabrze
+    ascii_name: Zabrze
+    region: województwo śląskie
+    lat: 50.30862
+    lon: 18.78637
+    radius_m: 8000
+    smart_order: 22
+  - key: pl-zawiercie
+    name: Zawiercie
+    ascii_name: Zawiercie
+    region: województwo śląskie
+    lat: 50.48442
+    lon: 19.43339
+    radius_m: 3000
+    smart_order: 86
+  - key: pl-laziska-gorne
+    name: Łaziska Górne
+    ascii_name: Laziska Gorne
+    region: województwo śląskie
+    lat: 50.15009
+    lon: 18.83907
+    radius_m: 3000
+    smart_order: 196
+  - key: pl-swietochlowice
+    name: Świętochłowice
+    ascii_name: Swietochlowice
+    region: województwo śląskie
+    lat: 50.29058
+    lon: 18.91951
+    radius_m: 3000
+    smart_order: 88
+  - key: pl-zory
+    name: Żory
+    ascii_name: Zory
+    region: województwo śląskie
+    lat: 50.0455
+    lon: 18.69435
+    radius_m: 5000
+    smart_order: 61
+  - key: pl-zywiec
+    name: Żywiec
+    ascii_name: Zywiec
+    region: województwo śląskie
+    lat: 49.68903
+    lon: 19.20305
+    radius_m: 3000
+    smart_order: 147
+  - key: pl-kielce
+    name: Kielce
+    ascii_name: Kielce
+    region: województwo świętokrzyskie
+    lat: 50.87199
+    lon: 20.63105
+    radius_m: 8000
+    smart_order: 18
+  - key: pl-ostrowiec-swietokrzyski
+    name: Ostrowiec Świętokrzyski
+    ascii_name: Ostrowiec Swietokrzyski
+    region: województwo świętokrzyskie
+    lat: 50.93988
+    lon: 21.38743
+    radius_m: 5000
+    smart_order: 64
+  - key: pl-sandomierz
+    name: Sandomierz
+    ascii_name: Sandomierz
+    region: województwo świętokrzyskie
+    lat: 50.67931
+    lon: 21.74951
+    radius_m: 3000
+    smart_order: 206
+  - key: pl-skarzysko-kamienna
+    name: Skarżysko-Kamienna
+    ascii_name: Skarzysko-Kamienna
+    region: województwo świętokrzyskie
+    lat: 51.11388
+    lon: 20.85788
+    radius_m: 3000
+    smart_order: 106
+  - key: pl-starachowice
+    name: Starachowice
+    ascii_name: Starachowice
+    region: województwo świętokrzyskie
+    lat: 51.05189
+    lon: 21.07614
+    radius_m: 3000
+    smart_order: 98

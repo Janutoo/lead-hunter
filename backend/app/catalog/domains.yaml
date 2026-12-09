@@ -1,0 +1,231 @@
+# Klasyfikacja adresów URL podczas weryfikacji stron.
+# Dopasowanie po domenie i wszystkich jej subdomenach (np. m.facebook.com -> facebook.com).
+
+social:
+  - facebook.com
+  - fb.com
+  - fb.me
+  - instagram.com
+  - instagr.am
+  - tiktok.com
+  - twitter.com
+  - x.com
+  - linkedin.com
+  - youtube.com
+  - youtu.be
+  - linktr.ee
+  - wa.me
+  - whatsapp.com
+  - t.me
+  - pinterest.com
+  - threads.net
+  - snapchat.com
+  - vk.com
+
+directory:
+  - tripadvisor.com
+  - tripadvisor.co.uk
+  - tripadvisor.it
+  - tripadvisor.de
+  - tripadvisor.pl
+  - booking.com
+  - airbnb.com
+  - airbnb.pl
+  - airbnb.it
+  - expedia.com
+  - hotels.com
+  - agoda.com
+  - trivago.com
+  - hostelworld.com
+  - vrbo.com
+  - holidu.com
+  - google.com
+  - goo.gl
+  - g.page
+  - maps.app.goo.gl
+  - yelp.com
+  - foursquare.com
+  - restaurantguru.com
+  - thefork.com
+  - zomato.com
+  - pyszne.pl
+  - glovo.com
+  - glovoapp.com
+  - wolt.com
+  - ubereats.com
+  - bolt.eu
+  - panoramafirm.pl
+  - pkt.pl
+  - aleo.com
+  - oferteo.pl
+  - fixly.pl
+  - olx.pl
+  - zumi.pl
+  - aktualizacja.onet.pl
+  - cylex.pl
+  - cylex.com
+  - hotfrog.pl
+  - firmy.net
+  - gowork.pl
+  - booksy.com
+  - nocowanie.pl
+  - e-turysta.pl
+  - noclegi.pl
+  - meteor-turystyka.pl
+  - getyourguide.com
+  - viator.com
+  - kayak.com
+  - business.site
+  - virtualtourist.com
+  - placestars.com
+  - edialtour.com
+  - matterport.com
+  # Menu QR / linki do menu (to nie są oficjalne strony)
+  - myqrcode.mobi
+  - qrco.de
+  - qr-code-generator.com
+  - menu.qr
+  - qrcodechimp.com
+  - beaconstac.com
+  - flowcode.com
+
+# Darmowe kreatory stron – to są strony, ale zwykle słabej jakości (sygnał modernizacji).
+free_builders:
+  - wixsite.com
+  - wix.com
+  - site123.me
+  - webnode.com
+  - webnode.pl
+  - webnode.page
+  - jimdosite.com
+  - jimdofree.com
+  - wordpress.com
+  - blogspot.com
+  - weebly.com
+  - sites.google.com
+  - carrd.co
+  - site90.net
+  - strikingly.com
+  - mystrikingly.com
+  - godaddysites.com
+  - canva.site
+  - my.canva.site
+
+# Fragmenty treści oznaczające stronę parkingową, wygasłą lub domyślną stronę serwera.
+placeholder_markers:
+  - zasoby i informacje
+  - topic related searching
+  - for sale
+  - under maintenance
+  - w przygotowaniu
+  - related searches
+  - registered & hosted in
+  - parking page
+  - ta strona jest na sprzedaż
+  - brandbucket
+  - is for sale
+  - hover realnames
+  - domain is for sale
+  - this domain may be for sale
+  - buy this domain
+  - domain for sale
+  - domena na sprzedaż
+  - domena jest na sprzedaż
+  - ta domena jest na sprzedaż
+  - domena została zarejestrowana
+  - domena zarejestrowana
+  - sedoparking
+  - parkingcrew
+  - bodis.com
+  - dan.com
+  - afternic
+  - hugedomains
+  - this domain has expired
+  - domain has expired
+  - account suspended
+  - konto zostało zawieszone
+  - index of /
+  - welcome to nginx
+  - apache2 ubuntu default page
+  - apache2 debian default page
+  - it works!
+  - default web site page
+  - future home of something quite cool
+  - coming soon
+  - under construction
+  - strona w budowie
+  - strona w przygotowaniu
+  - website is under construction
+  - faqja në ndërtim
+  - hostinger
+  - this site can't be reached
+
+# Przejęte strony (spam hazardowy, SEO): strona istnieje, ale nie jest już stroną firmy.
+spam_markers:
+  - slot gacor
+  - situs slot
+  - slot online
+  - judi online
+  - judi slot
+  - togel
+  - bandar slot
+  - slot88
+  - maxwin
+  - rtp slot
+  - sbobet
+  - casino online
+  - online casino
+  - poker online
+  - pragmatic play
+
+# Sieci hotelowe i marki: strona centralna sieci, nie własna domena obiektu.
+chain_name_markers:
+  - affiliated by
+  - by melia
+  - by wyndham
+  - by marriott
+  - by hilton
+  - tribute portfolio
+  - autograph collection
+  - curio collection
+  - best western
+  - radisson
+  - hilton
+  - marriott
+  - sheraton
+  - holiday inn
+  - ramada
+  - wyndham
+  - mercure
+  - novotel
+  - ibis
+  - rixos
+  - iberostar
+  - kempinski
+  - movenpick
+  - doubletree
+  - hampton by
+  - courtyard by
+  - mcdonald
+  - kfc
+  - burger king
+  - starbucks
+  - domino's
+  - pizza hut
+  - zabka
+  - biedronka
+chain_domains:
+  - melia.com
+  - wyndhamhotels.com
+  - marriott.com
+  - hilton.com
+  - ihg.com
+  - all.accor.com
+  - accor.com
+  - radissonhotels.com
+  - bestwestern.com
+  - choicehotels.com
+  - iberostar.com
+  - kempinski.com
+  - movenpick.com
+  - rixos.com

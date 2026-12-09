@@ -1,0 +1,35 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# data (discovered leads, caches, Overture extracts, exports)
+backend/data/
+/exports/
+*.db
+*.db-wal
+*.db-shm
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# node
+node_modules/
+web/.next/
+web/out/
+*.tsbuildinfo
+
+.DS_Store
+
+# browser test artifacts (screenshots, downloaded exports with lead data)
+.playwright-mcp/
+
+# local backups (contain lead data)
+/backups/
+
+# local-only notes and validation data (real business names)
+private/

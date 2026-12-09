@@ -1,0 +1,322 @@
+# English translations of the texts the server shows (Polish is the canonical language).
+# exact: whole text -> translation. templates: {name} placeholders match any text, which is
+# translated too (hosts and numbers stay as they are). Order matters: specific ones first.
+# Industry, country and score-band labels come from label_en / name_en in the other files.
+
+exact:
+  "Wyniki nie są zapisywane": "Results are not stored"
+  "potwierdzona (nazwa lub telefon na stronie)": "confirmed (name or phone on the page)"
+  "działa, bez jednoznacznego potwierdzenia nazwy": "works, name not clearly confirmed"
+  "istnieje, ale blokuje automatyczne sprawdzenie": "exists but blocks automated checks"
+  "nie działa": "does not work"
+  "strona parkingowa, wygasła lub w budowie": "parked, expired or under construction"
+  "przekierowuje do mediów społecznościowych": "redirects to social media"
+  "przekierowuje do katalogu/portalu": "redirects to a directory/portal"
+  "zablokowana ze względów bezpieczeństwa": "blocked for security reasons"
+  "nie odpowiada w wyznaczonym czasie (może działać wolno)": "no answer in time (may be slow)"
+  "prawdopodobnie strona tej firmy (nazwa w tytule), wymaga sprawdzenia": "probably this business's site (name in the title), needs checking"
+  "domena przejęta (spam hazardowy), to nie jest już strona firmy": "domain taken over (gambling spam), no longer the business's site"
+  "strona firmy w budowie lub w przerwie technicznej": "business site under construction or in maintenance"
+  "domena nie istnieje (brak DNS)": "domain does not exist (no DNS)"
+  "pasująca nazwa, brak dodatkowego potwierdzenia": "matching name, no further confirmation"
+  "inna firma lub brak dopasowania": "another business or no match"
+  "brak dopasowania": "no match"
+  "brak oficjalnej strony w wynikach": "no official website in the results"
+  "wcześniej potwierdzona, teraz bez pełnego potwierdzenia": "confirmed before, not fully confirmed now"
+  "nazwa w tytule strony": "name in the page title"
+  "wyszukiwarkę": "the search engine"
+  "sprawdzenie domen": "domain checks"
+  "Strona może istnieć, ale nie udało się jej automatycznie sprawdzić": "A website may exist, but it could not be checked automatically"
+  "Podana strona nie działa – firma może potrzebować nowej strony": "The listed website does not work – the business may need a new one"
+  "Źródło podaje tylko wizytówkę Google – sprawdź stronę w Google": "The source lists only a Google profile – check the website on Google"
+  "Nie odnaleziono oficjalnej strony; firma ma profil w mediach społecznościowych": "No official website found; the business has a social media profile"
+  "Nie odnaleziono oficjalnej strony; firma widnieje tylko w katalogach": "No official website found; the business is listed only in directories"
+  "Za mało danych, aby ocenić obecność w internecie": "Not enough data to judge the online presence"
+  "Nie odnaleziono oficjalnej strony internetowej": "No official website found"
+  "Wyszukiwarka (Brave): brak oficjalnej strony w wynikach": "Search engine (Brave): no official website in the results"
+  "Automatyczne sprawdzenie znalazło stronę, a decyzja ręczna mówi „brak strony”": "The automated check found a website, but the manual decision says “no website”"
+  "Automatyczne sprawdzenie: strona wskazana ręcznie nie działa": "Automated check: the manually entered website does not work"
+  "Strona potwierdzona ręcznie": "Website confirmed manually"
+  "Brak strony potwierdzony ręcznie": "No website, confirmed manually"
+  "Tylko media społecznościowe – potwierdzone ręcznie": "Social media only – confirmed manually"
+  "Strona podana ręcznie i sprawdzona: potwierdzona": "Website entered manually and checked: confirmed"
+  "Nie sprawdzono": "Not checked"
+  "Tylko dane źródłowe (słaba przesłanka)": "Source data only (weak evidence)"
+  "Źródła + sprawdzenie domen (ograniczona weryfikacja)": "Sources + domain checks (limited)"
+  "Źródła + domeny + wyszukiwarka (średnia przesłanka)": "Sources + domains + search engine (medium evidence)"
+  "Potwierdzone ręcznie": "Confirmed manually"
+  "Wysoka – strona potwierdzona": "High – website confirmed"
+  "Średnia – strona ze źródła działa": "Medium – source website works"
+  "Niska": "Low"
+  "Prawdopodobnie ma stronę – sprawdź ręcznie": "Probably has a website – check manually"
+  "Podana strona nie działa – sprawdź ręcznie": "Listed website does not work – check manually"
+  "Strona nie odpowiada – sprawdź ręcznie": "Website does not answer – check manually"
+  "Brak danych": "No data"
+  "Strona potwierdzona": "Website confirmed"
+  "Prawdopodobnie ma stronę": "Probably has a website"
+  "Nie odnaleziono strony": "No website found"
+  "Strona nie działa": "Website does not work"
+  "Tylko social media": "Social media only"
+  "Wymaga weryfikacji": "Needs review"
+  "nazwa firmy w tytule znalezionej strony": "business name in the title of the found page"
+  "podobna firma obok ma stronę": "a similar business nearby has a website"
+  "strona ze źródła blokuje automatyczne sprawdzenie": "the source website blocks automated checks"
+  "strona podana w źródłach nie działa": "the website listed in the sources does not work"
+  "strona nie odpowiedziała": "the website did not answer"
+  "domena z nazwą firmy blokuje automatyczne sprawdzenie": "a domain with the business name blocks automated checks"
+  "decyzja ręczna różni się od automatycznego sprawdzenia": "the manual decision differs from the automated check"
+  "potwierdzone ręcznie": "confirmed manually"
+  "brak strony potwierdzony ręcznie": "no website, confirmed manually"
+  "za mało danych o firmie": "not enough data about the business"
+  "obiekt sieci – strona zwykle w serwisie sieci": "chain property – site usually on the chain's"
+  "Strona znaleziona": "Website found"
+  "Tylko media społecznościowe": "Social media only"
+  "Tylko katalogi/portale": "Directories/portals only"
+  "Do ręcznej weryfikacji": "Manual review"
+  "Za mało danych": "Not enough data"
+  "Nowy": "New"
+  "Do sprawdzenia": "To check"
+  "Warto skontaktować": "Worth contacting"
+  "Wiadomość przygotowana": "Message prepared"
+  "Skontaktowano": "Contacted"
+  "Odpowiedział": "Replied"
+  "Zainteresowany": "Interested"
+  "Niezainteresowany": "Not interested"
+  "Klient": "Client"
+  "Nie kontaktować": "Do not contact"
+  "prawdopodobna strona – sprawdź": "probable website – check"
+  "nie odpowiada – sprawdź": "does not answer – check"
+  "ma stronę": "has a website"
+  "brak strony": "no website"
+  "tylko social media": "social media only"
+  "strona firmy": "company website"
+  "telefon": "phone"
+  "inne": "other"
+  "Nazwa firmy": "Business name"
+  "Kraj": "Country"
+  "Miasto": "City"
+  "Branża": "Industry"
+  "Adres": "Address"
+  "Telefon": "Phone"
+  "Strona WWW": "Website"
+  "Status strony": "Website status"
+  "Pewność weryfikacji": "Verification confidence"
+  "Liczba opinii": "Reviews"
+  "Ocena": "Rating"
+  "Potencjał": "Score"
+  "Szansa": "Opportunity"
+  "Link do wizytówki": "Listing link"
+  "Źródło": "Source"
+  "Data znalezienia": "Found on"
+  "Status leada": "Lead status"
+  "Notatki": "Notes"
+  "Uzasadnienie potencjału": "Score explanation"
+  "Dowody weryfikacji strony": "Website verification evidence"
+  "Weryfikacja ręczna": "Manual verification"
+  "Google Maps (wyszukiwanie)": "Google Maps (search)"
+  "ID leada": "Lead ID"
+  "Leady": "Leads"
+  "Źródła i licencje": "Sources and licences"
+  "Liczba rekordów": "Records"
+  "Opinie i oceny": "Reviews and ratings"
+  "Dane z Google Places i Brave nie są eksportowane (warunki API).": "Google Places and Brave data are not exported (API terms)."
+  "Brak danych – aktywne źródła nie udostępniają opinii do zapisu.": "No data – the active sources do not allow storing reviews."
+  "„Nie odnaleziono strony” nie oznacza, że firma na pewno jej nie ma.": "“No website found” does not mean the business certainly has none."
+  "Publiczny numer nie oznacza zgody na marketing ani aktywnego WhatsApp.": "A public number does not mean marketing consent or an active WhatsApp."
+  "Overture Maps Foundation, CDLA-Permissive-2.0 / Apache-2.0 (licencja zależna od źródła) – docs.overturemaps.org/attribution": "Overture Maps Foundation, CDLA-Permissive-2.0 / Apache-2.0 (licence depends on the source) – docs.overturemaps.org/attribution"
+  "Tylko media społecznościowe, brak odnalezionej strony": "Social media only, no website found"
+  "Tylko wpisy w katalogach, brak odnalezionej strony": "Directory listings only, no website found"
+  "Nie odnaleziono oficjalnej strony": "No official website found"
+  "Nowa strona": "New website"
+  "Redesign": "Redesign"
+  "Brak": "None"
+  "Firma z branży turystyczno-gastronomicznej": "Tourism and hospitality business"
+  "Firma usługowa": "Service business"
+  "Firma": "Business"
+  "darmowy kreator": "free site builder"
+  "brak HTTPS": "no HTTPS"
+  "brak wersji mobilnej": "no mobile version"
+  "Firma ma działającą stronę internetową.": "The business has a working website."
+  "Nie odnaleziono oficjalnej strony internetowej.": "No official website found."
+  "Firma prowadzi profil w mediach społecznościowych.": "The business has a social media profile."
+  "Obiekt sieci – strona prowadzona centralnie przez sieć.": "Chain property – the website is run centrally by the chain."
+  "Strona firmy nie działa": "The business website does not work"
+  "Strona firmy nie działa.": "The business website does not work."
+  "Strona podana w źródłach nie działa.": "The website listed in the sources does not work."
+  "Prawdopodobnie ma stronę – sprawdź przed kontaktem": "Probably has a website – check before contacting"
+  "Znaleziono stronę, która prawdopodobnie należy do firmy – sprawdź ją.": "Found a website that probably belongs to the business – check it."
+  "Strony nie udało się sprawdzić automatycznie": "The website could not be checked automatically"
+  "Strona istnieje lub może istnieć – nie udało się jej sprawdzić.": "A website exists or may exist – it could not be checked."
+  "Decyzja ręczna różni się od automatycznego sprawdzenia – sprawdź.": "The manual decision differs from the automated check – review it."
+  "Strona internetowa nie została jeszcze sprawdzona.": "The website has not been checked yet."
+  "Poprawny publiczny numer telefonu": "Valid public phone number"
+  "Profil społecznościowy": "Social profile"
+  "Wysoka pewność istnienia w Overture": "High existence confidence in Overture"
+  "Podane godziny otwarcia": "Opening hours listed"
+  "Potwierdzona w 2 niezależnych źródłach": "Confirmed in 2 independent sources"
+  "Brak telefonu, profilu i adresu": "No phone, profile or address"
+  "Dostępnych danych jest mało.": "Little data is available."
+  "Niska pewność istnienia firmy": "Low confidence that the business exists"
+  "To prawdopodobnie sieć lub marka z centralną stroną.": "This is probably a chain or brand with a central website."
+  "Brak danych o opiniach w źródłach.": "No review data in the sources."
+  "Warto zweryfikować ręcznie i rozważyć kontakt.": "Worth checking manually and considering contact."
+  "turystyka": "tourism"
+  "usługi lokalne": "local services"
+  "media społecznościowe": "social media"
+  "wspólny numer telefonu i podobna nazwa": "same phone number and similar name"
+  "wspólny numer telefonu, różne nazwy": "same phone number, different names"
+  "wspólny profil społecznościowy i podobna nazwa": "same social profile and similar name"
+  "wspólny profil społecznościowy, różne nazwy": "same social profile, different names"
+  "wspólna domena strony i podobna nazwa": "same website domain and similar name"
+  "wspólna domena strony, różne nazwy": "same website domain, different names"
+  "Wznowiono zadanie po restarcie serwera": "Job resumed after a server restart"
+  "Weryfikacja stron": "Website verification"
+  "Ocena leadów": "Lead scoring"
+  "Brave: wyczerpany miesięczny budżet – pominięto": "Brave: monthly budget used up – skipped"
+  "Wybierz co najmniej jedną branżę": "Choose at least one industry"
+  "Wybierz co najmniej jedną miejscowość": "Choose at least one place"
+  "Brak skonfigurowanych miejscowości dla tego kraju": "No places configured for this country"
+  "zamknięta": "closed"
+  "Google nie podaje strony": "Google lists no website"
+  "Strona działa i potwierdza nazwę lub telefon firmy": "The website works and confirms the business name or phone"
+  "Strona wskazana przez Google nie działa": "The website listed by Google does not work"
+  "Strona nie odpowiedziała – sprawdź ręcznie": "The website did not answer – check manually"
+  "Strona działa, ale nie potwierdza jednoznacznie nazwy firmy": "The website works but does not clearly confirm the business name"
+  "brak współrzędnych do porównania": "no coordinates to compare"
+  "inny rodzaj działalności": "different type of business"
+  "nazwa ogólna – wymaga potwierdzenia": "generic name – needs confirmation"
+  "Google: zamknięte na stałe": "Google: permanently closed"
+  "Google odrzucił klucz API (sprawdź uprawnienia Places API (New))": "Google rejected the API key (check Places API (New) permissions)"
+  "Przekroczony limit zapytań Google": "Google request limit exceeded"
+  "Niepoprawny identyfikator miejsca Google": "Invalid Google place ID"
+  "Google Places nie jest skonfigurowane": "Google Places is not configured"
+  "Brave Search (weryfikacja stron)": "Brave Search (website verification)"
+  "Google Places (weryfikacja na żądanie)": "Google Places (on-demand verification)"
+  "Dostawca AI": "AI provider"
+  "Szkice wiadomości i oferty (opcjonalnie)": "Message and offer drafts (optional)"
+  "Opcjonalna synchronizacja": "Optional sync"
+  "Nie w MVP – tylko klik-do-czatu z ręcznym wysłaniem": "Not in the MVP – click-to-chat with manual sending only"
+  "Aktywne źródła nie udostępniają opinii do zapisu": "The active sources do not allow storing reviews"
+  "Nie znaleziono firmy": "Business not found"
+  "Nie znaleziono zadania": "Job not found"
+  "Nie znaleziono pary": "Pair not found"
+  "Nie znaleziono harmonogramu": "Schedule not found"
+  "Wszystkie lokalizacje zostały już przetworzone": "All locations have already been processed"
+  "Dla tej firmy znaleziono stronę – najpierw zweryfikuj ją ręcznie": "A website was found for this business – verify it manually first"
+  "Google Sheets nie jest skonfigurowane": "Google Sheets is not configured"
+  "Niepoprawny adres strony": "Invalid website address"
+  "Niepoprawna domena": "Invalid domain"
+  "To profil społecznościowy lub katalog, a nie własna strona firmy": "This is a social profile or a directory, not the business's own website"
+  "To profil społecznościowy lub katalog – wybierz „Tylko social media” albo podaj własną stronę firmy": "This is a social profile or a directory – choose “Social media only” or enter the business's own website"
+  "Strona nie odpowiada. Potwierdź mimo to, jeśli wiesz, że należy do firmy.": "The website does not answer. Confirm anyway if you know it belongs to the business."
+  "Podaj adres strony albo potwierdź bez adresu": "Enter the website address or confirm without one"
+  "Brave Search nie jest skonfigurowane": "Brave Search is not configured"
+  "Wyczerpany miesięczny budżet Brave": "Brave monthly budget used up"
+  "Firma oznaczona jako NIE KONTAKTOWAĆ": "Business marked as DO NOT CONTACT"
+  "Brak poprawnego numeru telefonu": "No valid phone number"
+  "otwarcie linku ≠ wysłanie wiadomości": "opening the link ≠ sending the message"
+  "Brak nagłówka żądania aplikacji": "Missing application request header"
+  "Wewnętrzny błąd serwera": "Internal server error"
+  "Niepoprawne wyrażenie cron": "Invalid cron expression"
+  "Brak biblioteki gspread": "The gspread library is missing"
+  "Niepoprawne GOOGLE_SHEETS_CREDENTIALS_JSON (JSON lub ścieżka do pliku)": "Invalid GOOGLE_SHEETS_CREDENTIALS_JSON (JSON or a file path)"
+  "Arkusz ma inne kolumny niż eksport Lead Hunter – użyj pustej zakładki": "The sheet has different columns than the Lead Hunter export – use an empty tab"
+  "Nie znaleziono arkusza – udostępnij go adresowi konta serwisowego": "Sheet not found – share it with the service account address"
+  "Szkic AI – przeczytaj i popraw przed wysłaniem.": "AI draft – read and edit before sending."
+  "Model zwrócił niepoprawną strukturę oferty": "The model returned an invalid offer structure"
+  "Brak modelu": "No model"
+  "AI wyłączone": "AI is off"
+  "Brak ANTHROPIC_API_KEY": "ANTHROPIC_API_KEY is missing"
+  "Brak OPENAI_API_KEY": "OPENAI_API_KEY is missing"
+  "Brak OPENROUTER_API_KEY": "OPENROUTER_API_KEY is missing"
+  "Nie ustawiono modelu AI dla tego zastosowania": "No AI model is set for this purpose"
+  "Model odmówił przygotowania tej treści": "The model declined to write this content"
+  "Model nie zwrócił treści": "The model returned no content"
+  "Odpowiedź została ucięta – spróbuj ponownie": "The answer was cut off – try again"
+  "Nieprawidłowy klucz ANTHROPIC_API_KEY": "Invalid ANTHROPIC_API_KEY"
+  "Limit zapytań do Claude – spróbuj za chwilę": "Claude rate limit – try again shortly"
+  "Brak połączenia z API Claude": "No connection to the Claude API"
+  "Model zwrócił niepoprawny JSON": "The model returned invalid JSON"
+  "brak hosta": "no host"
+  "niepoprawny port": "invalid port"
+  "gniazda unix są zablokowane": "unix sockets are blocked"
+  "Niepoprawna odpowiedź JSON": "Invalid JSON response"
+  "Brave: przekroczony limit zapytań (429)": "Brave: request limit exceeded (429)"
+
+templates:
+  - ["(brak strony) {social}", "(no website) {social}"]
+  - ["Strona ze źródła {host}: {outcome}", "Website from the source {host}: {outcome}"]
+  - ["Znaleziono stronę przez podobną firmę obok ({hint}): {host} (potwierdzona)", "Found a website via a similar business nearby ({hint}): {host} (confirmed)"]
+  - ["Znaleziono stronę przez {how}: {host} (potwierdzona)", "Found a website via {how}: {host} (confirmed)"]
+  - ["Prawdopodobna strona firmy: podobna firma obok ({hint}) ma stronę {host} – sprawdź ręcznie, czy to ta sama firma", "Probable business website: a similar business nearby ({hint}) has the website {host} – check manually whether it is the same business"]
+  - ["Prawdopodobna strona firmy: {host} ze źródła działa, ale blokuje automatyczne sprawdzenie – sprawdź ręcznie", "Probable business website: {host} from the source works but blocks automated checks – check manually"]
+  - ["Prawdopodobna strona firmy: {host} ({why}) – sprawdź ręcznie przed kontaktem", "Probable business website: {host} ({why}) – check manually before contacting"]
+  - ["Domena {host} istnieje, ale blokuje automatyczne sprawdzenie – sprawdź ręcznie, czy to strona firmy", "The domain {host} exists but blocks automated checks – check manually whether it is the business's website"]
+  - ["Wcześniej potwierdzona strona {host} teraz nie działa ({outcome}) – firma może potrzebować nowej strony", "The previously confirmed website {host} does not work now ({outcome}) – the business may need a new one"]
+  - ["Znaleziona strona firmy {host} nie działa (w budowie lub przerwa techniczna) – firma może potrzebować nowej strony", "The found business website {host} does not work (under construction or maintenance) – the business may need a new one"]
+  - ["Sprawdzono {n} prawdopodobnych domen: {list}", "Checked {n} likely domains: {list}"]
+  - ["Wyszukiwarka (Brave): {list}", "Search engine (Brave): {list}"]
+  - ["{line} (źródło: {source})", "{line} (source: {source})"]
+  - ["Szansa: {opportunity}.", "Opportunity: {opportunity}."]
+  - ["Strona do modernizacji: {issues}", "Website to modernise: {issues}"]
+  - ["Firma ma stronę, ale z widocznymi brakami ({issues}).", "The business has a website, but with visible gaps ({issues})."]
+  - ["{label} (mnożnik pewności {factor})", "{label} (confidence multiplier {factor})"]
+  - ["Branża: {industry}", "Industry: {industry}"]
+  - ["Rynek: {place} ({market})", "Market: {place} ({market})"]
+  - ["Działa w popularnej miejscowości turystycznej ({place}).", "Operates in a popular tourist town ({place})."]
+  - ["Sieć / marka ({brand})", "Chain / brand ({brand})"]
+  - ["Dostępny kontakt: {channels}.", "Available contact: {channels}."]
+  - ["stopka © {year}", "footer © {year}"]
+  - ["ta sama nazwa w odległości {d} m", "same name {d} m away"]
+  - ["nazwa zawiera się w drugiej, odległość {d} m", "one name contains the other, {d} m away"]
+  - ["podobna nazwa w odległości {d} m", "similar name {d} m away"]
+  - ["Plan: {n} zapytań ({locations} miejscowości × {industries} branż × dostawcy)", "Plan: {n} queries ({locations} places × {industries} industries × providers)"]
+  - ["pominięto – sprawdzone {days} dni temu", "skipped – checked {days} days ago"]
+  - ["Osiągnięto bezpieczny limit {n} rekordów – pozostałe zapytania pominięto", "Reached the safety limit of {n} records – remaining queries skipped"]
+  - ["{label}: {found} rekordów ({new} nowych)", "{label}: {found} records ({new} new)"]
+  - ["{label}: błąd – {error}", "{label}: error – {error}"]
+  - ["Znaleziono {n} unikalnych firm; limit {max} – wybrano najbardziej obiecujące, {rest} zapisano bez weryfikacji", "Found {n} unique businesses; limit {max} – the most promising were chosen, {rest} saved without verification"]
+  - ["Zakończono: {n} firm, {high} leadów do działania, {nosite} bez odnalezionej strony, {review} do weryfikacji", "Finished: {n} businesses, {high} actionable leads, {nosite} without a website found, {review} to review"]
+  - ["Weryfikacja stron: wszystkie firmy sprawdzone w ostatnich {days} dniach – pominięto", "Website verification: all businesses checked in the last {days} days – skipped"]
+  - ["Weryfikacja stron: {n} firm", "Website verification: {n} businesses"]
+  - ["Weryfikacja nie powiodła się dla jednej firmy: {error}", "Verification failed for one business: {error}"]
+  - ["Brave: sprawdzam {n} najlepszych leadów bez strony", "Brave: checking the {n} best leads without a website"]
+  - ["Brave: {error} – przerywam etap wyszukiwania", "Brave: {error} – stopping the search step"]
+  - ["Zadanie przerwane błędem: {error}", "Job stopped by an error: {error}"]
+  - ["Brak zadania {id}", "No job {id}"]
+  - ["Nieznany kraj: {code}", "Unknown country: {code}"]
+  - ["{place} nie leży w kraju {code}", "{place} is not in country {code}"]
+  - ["Nieznana branża: {key}", "Unknown industry: {key}"]
+  - ["Nieznana lokalizacja: {key}", "Unknown location: {key}"]
+  - ["Nieznana miejscowość w {code}: {name}", "Unknown place in {code}: {name}"]
+  - ["Wyczerpany miesięczny limit Google ({sku}: {cap})", "Google monthly limit used up ({sku}: {cap})"]
+  - ["Google wskazuje profil społecznościowy", "Google points to a social profile"]
+  - ["Google wskazuje profil {network}", "Google points to a {network} profile"]
+  - ["Google wskazuje portal {host}, nie własną stronę", "Google points to the portal {host}, not an own website"]
+  - ["Błąd połączenia z Google: {error}", "Google connection error: {error}"]
+  - ["Błąd Google Sheets: {error}", "Google Sheets error: {error}"]
+  - ["Dzisiaj {used} / {cap} zapytań", "Today {used} / {cap} requests"]
+  - ["{n} lokalnych wycinków danych", "{n} local data extracts"]
+  - ["W tym miesiącu: wyszukiwania {text} / {text_cap}, szczegóły {details} / {details_cap}.", "This month: searches {text} / {text_cap}, details {details} / {details_cap}."]
+  - ["W tym miesiącu {used} / {cap}", "This month {used} / {cap}"]
+  - ["Osiągnięto miesięczny budżet AI ({budget} USD)", "Monthly AI budget reached ({budget} USD)"]
+  - ["Nieznany dostawca: {provider}", "Unknown provider: {provider}"]
+  - ["Model {model} jest niedostępny", "Model {model} is unavailable"]
+  - ["Błąd API Claude ({code})", "Claude API error ({code})"]
+  - ["Nieprawidłowy klucz API ({name})", "Invalid API key ({name})"]
+  - ["Limit zapytań ({name}) – spróbuj za chwilę", "Rate limit ({name}) – try again shortly"]
+  - ["Błąd API {name} ({code})", "{name} API error ({code})"]
+  - ["Brak połączenia z {name}", "No connection to {name}"]
+  - ["Wyczerpany dzienny limit zapytań Overpass ({cap})", "Overpass daily request limit used up ({cap})"]
+  - ["Wszystkie serwery Overpass zawiodły: {errors}", "All Overpass servers failed: {errors}"]
+  - ["Nie można ustalić wydania Overture: {error}", "Cannot determine the Overture release: {error}"]
+  - ["Synchronizacja Overture nie powiodła się: {error}", "Overture sync failed: {error}"]
+  - ["niedozwolony schemat: {scheme}", "scheme not allowed: {scheme}"]
+  - ["niedozwolony port {port}", "port not allowed {port}"]
+  - ["niedozwolony host {host}", "host not allowed {host}"]
+  - ["adres niepubliczny {ip}", "non-public address {ip}"]
+  - ["{host} wskazuje na adres niepubliczny {ip}", "{host} points to a non-public address {ip}"]
+  - ["DNS: brak adresów dla {host}", "DNS: no addresses for {host}"]
+  # generic: keep last
+  - ["{noun}: {industry}.", "{noun}: {industry}."]
+  - ["{host} ({outcome})", "{host} ({outcome})"]

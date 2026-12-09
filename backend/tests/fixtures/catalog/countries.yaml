@@ -1,0 +1,9 @@
+# Test-only country: the regression fixtures were recorded in Albania.
+AL:
+  name_pl: Albania
+  name_local: Shqipëria
+  phone_region: AL
+  message_languages: [sq, en, it]
+  tlds: [al, com.al, com]
+  legal_note: null
+  enabled: true

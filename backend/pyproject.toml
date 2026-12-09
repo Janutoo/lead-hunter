@@ -1,0 +1,85 @@
+[project]
+name = "lead-hunter"
+version = "0.1.0"
+description = "Lead Hunter: B2B lead discovery engine"
+authors = [
+    { name = "Kamil Janusz", email = "97851926+Janutoo@users.noreply.github.com" }
+]
+license = "PolyForm-Noncommercial-1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.20.0",
+    "anthropic>=1.15.0",
+    "croniter>=6.2.4",
+    "duckdb>=1.5.6",
+    "fastapi>=0.143.3",
+    "gspread>=6.2.1",
+    "httpcore>=1.0.9",
+    "httpx>=0.28.1",
+    "openai>=3.31.0",
+    "openpyxl>=3.1.5",
+    "phonenumbers>=9.0.41",
+    "pydantic>=2.14.1",
+    "pydantic-settings>=2.16.0",
+    "python-multipart>=0.0.32",
+    "pyyaml>=6.0.3",
+    "rapidfuzz>=3.14.6",
+    "selectolax>=1.0.0",
+    "sqlalchemy>=2",
+    "tenacity>=9.2.1",
+    "unidecode>=1.4.0",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+hunter = "app.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "app"
+module-root = ""
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+markers = ["live: hits real external APIs (opt-in: pytest -m live)"]
+addopts = "-m 'not live'"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes
+    "B",        # bugbear
+    "I",        # import order
+    "UP",       # modern syntax
+    "SIM",      # simplifications
+    "C90",      # complexity
+    "ARG",      # unused arguments
+    "N",        # naming
+    "RET",      # return statements
+]
+ignore = ["B008"]  # FastAPI's Depends() in defaults is the intended idiom
+
+[tool.ruff.lint.mccabe]
+max-complexity = 15
+
+[tool.ruff.lint.per-file-ignores]
+# Fakes and fixtures implement real interfaces and do not use every argument.
+"tests/**" = ["ARG"]
+# Export columns share one (business, context) signature; most use only one of them.
+"app/exports/columns.py" = ["ARG005"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+    "respx>=0.23.1",
+    "ruff>=0.17.1",
+]

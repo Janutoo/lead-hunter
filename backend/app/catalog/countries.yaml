@@ -1,0 +1,18 @@
+# Kraje obsługiwane przez Lead Hunter: tylko Polska.
+# Dodanie kraju = nowy wpis tutaj + plik locations/<kod>.yaml. Bez zmian w kodzie.
+#
+# phone_region      – region dla biblioteki phonenumbers (ISO 3166-1 alpha-2)
+# message_languages – języki wiadomości proponowane dla leadów z tego kraju (pierwszy = domyślny)
+# tlds              – domeny sprawdzane przy wyszukiwaniu kandydatów na stronę firmy
+# legal_note        – klucz ostrzeżenia prawnego wyświetlanego przy kontakcie (null = brak)
+# overture_bbox     – [min_lon, min_lat, max_lon, max_lat], używane przy synchronizacji Overture
+
+PL:
+  name_pl: Polska
+  name_en: Poland
+  name_local: Polska
+  phone_region: PL
+  message_languages: [pl, en]
+  tlds: [pl, com.pl, com]
+  legal_note: pl_pke
+  enabled: true

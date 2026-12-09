@@ -1,0 +1,1457 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-10-16T17:32:19Z",
+  "timestamp_areas_base": "2026-10-15T18:28:46Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 2357702713,
+   "lat": 39.7716291,
+   "lon": 19.9984329,
+   "tags": {
+    "amenity": "bar",
+    "name": "The lemadu dirape'bamode pub",
+    "name:sq": "Dumazu e desubu"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4297201943,
+   "lat": 39.7789646,
+   "lon": 20.0069191,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Robebu"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4335330795,
+   "lat": 39.7709906,
+   "lon": 19.9980969,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Zekofu bar restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4349646382,
+   "lat": 39.76941,
+   "lon": 20.0005281,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Piceri Dukuze",
+    "phone": "+355 69 219 9351"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4375165315,
+   "lat": 39.7712763,
+   "lon": 20.0027201,
+   "tags": {
+    "amenity": "bar",
+    "name": "Parare"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4382435199,
+   "lat": 39.7729116,
+   "lon": 20.0000503,
+   "tags": {
+    "amenity": "restaurant",
+    "name:en": "Numinu"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4929269922,
+   "lat": 39.7695519,
+   "lon": 20.0005261,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "fast_food;gyros;shawarma;international",
+    "name": "Nikeve"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4984731224,
+   "lat": 39.7885787,
+   "lon": 20.0113545,
+   "tags": {
+    "addr:postcode": "9706",
+    "addr:street": "Rr. Sarandë-Butrint",
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "cuisine": "seafood",
+    "email": "venue.profile1@gmail.com",
+    "name": "The Teduku House Restaurant",
+    "opening_hours": "24/7",
+    "outdoor_seating": "yes",
+    "phone": "00355694757491"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5032182225,
+   "lat": 39.7681656,
+   "lon": 19.999416,
+   "tags": {
+    "amenity": "cafe",
+    "name": "Dumevi",
+    "name:sq": "Dumevi"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5033045637,
+   "lat": 39.7715512,
+   "lon": 20.002624,
+   "tags": {
+    "amenity": "cafe",
+    "name:en": "Fomasa"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5035053422,
+   "lat": 39.7726271,
+   "lon": 20.0022479,
+   "tags": {
+    "amenity": "bar",
+    "name:en": "Vurili Bar Roroda"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5038858521,
+   "lat": 39.7727646,
+   "lon": 20.0004757,
+   "tags": {
+    "amenity": "cafe",
+    "name:en": "3 Kotabi"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5051761121,
+   "lat": 39.7718347,
+   "lon": 20.002449,
+   "tags": {
+    "amenity": "restaurant",
+    "name:en": "Fomasa"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5052005223,
+   "lat": 39.7692812,
+   "lon": 20.0010634,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "kebab",
+    "name": "Susoko"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5245266022,
+   "lat": 39.7762106,
+   "lon": 20.0067874,
+   "tags": {
+    "amenity": "bar",
+    "internet_access": "wlan",
+    "name": "Sibole"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6577165685,
+   "lat": 39.7726081,
+   "lon": 20.0038736,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "international;italian_pizza",
+    "name": "Ranagi Restaurant & Pizza"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6631100385,
+   "lat": 39.7693386,
+   "lon": 20.0008591,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Villa femozo denopi"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6632182475,
+   "lat": 39.7748792,
+   "lon": 20.0018722,
+   "tags": {
+    "amenity": "bar",
+    "name": "Fozuko"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6634235742,
+   "lat": 39.7700344,
+   "lon": 20.0002916,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Logede e Fesebo"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6634275240,
+   "lat": 39.768289,
+   "lon": 20.0026619,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Zufika"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6635806721,
+   "lat": 39.7692267,
+   "lon": 20.0031555,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Fopiru Fast Food Grill Traditional"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6642625887,
+   "lat": 39.7662768,
+   "lon": 19.9964726,
+   "tags": {
+    "addr:street": "Plazhi Paradise",
+    "amenity": "restaurant",
+    "name": "Letura Beach-Bar Restaurant",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "phone": "+355 67 578 6666"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6642690890,
+   "lat": 39.7700198,
+   "lon": 19.9978062,
+   "tags": {
+    "addr:postcode": "9706",
+    "amenity": "bar",
+    "internet_access": "wlan",
+    "name": "Dosobe Beach Club",
+    "phone": "+355 67 213 7215",
+    "website": "http://www.venue1.al"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6642702885,
+   "lat": 39.7663681,
+   "lon": 19.9969778,
+   "tags": {
+    "addr:street": "Rruga Riviera",
+    "amenity": "restaurant",
+    "name": "Radare",
+    "phone": "+355 68 881 5901"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6642716286,
+   "lat": 39.7666187,
+   "lon": 19.9969919,
+   "tags": {
+    "addr:postcode": "9706",
+    "addr:street": "Rruga Riviera",
+    "amenity": "restaurant",
+    "name": "Zerofi di Luloda",
+    "phone": "+355 69 577 7741"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6642748902,
+   "lat": 39.7700133,
+   "lon": 19.9977683,
+   "tags": {
+    "amenity": "bar"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6642768485,
+   "lat": 39.7660678,
+   "lon": 19.994391,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Fatiti Beach Bar Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6642886691,
+   "lat": 39.7673725,
+   "lon": 19.9981259,
+   "tags": {
+    "addr:street": "Rruga Riviera",
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "internet_access": "wlan",
+    "name": "Nepagu",
+    "phone": "+355 66 452 8084"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6644395564,
+   "lat": 39.7686042,
+   "lon": 19.9996254,
+   "tags": {
+    "addr:street": "Rruga Riviera",
+    "amenity": "restaurant",
+    "cuisine": "fish",
+    "name": "Satipi Fish-Fivepu and Grill",
+    "phone": "+355 69 785 3933"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6644411085,
+   "lat": 39.7726786,
+   "lon": 19.9982824,
+   "tags": {
+    "addr:postcode": "9706",
+    "addr:street": "Rruga 4 Ishujt",
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "internet_access": "wlan",
+    "name": "Zotegu Lounge Bar",
+    "phone": "+355 69 575 0047"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6644640900,
+   "lat": 39.7695537,
+   "lon": 20.0037035,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurant Te Ketulo"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6644728890,
+   "lat": 39.7683664,
+   "lon": 20.0019246,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Ketulo"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6644790287,
+   "lat": 39.7689854,
+   "lon": 20.0015405,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "italian_pizza",
+    "name": "Vilaga'gogigo ruzani Pizza 2",
+    "outdoor_seating": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6644791185,
+   "lat": 39.7685295,
+   "lon": 20.0019396,
+   "tags": {
+    "amenity": "fast_food",
+    "drive_through": "no",
+    "name": "Vazame",
+    "outdoor_seating": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6644791286,
+   "lat": 39.7689239,
+   "lon": 20.0002467,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6646086487,
+   "lat": 39.7489588,
+   "lon": 19.9754794,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Nemido e Notate"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6649472375,
+   "lat": 39.7645485,
+   "lon": 19.9961102,
+   "tags": {
+    "addr:street": "Rruga Freskia",
+    "amenity": "restaurant",
+    "internet_access": "wlan",
+    "name": "Febero",
+    "operator": "Veruni. Fupeba",
+    "phone": "+355 69 518 2633",
+    "website": "https://m.facebook.com/venue.profile2/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6649984388,
+   "lat": 39.7682423,
+   "lon": 20.0027442,
+   "tags": {
+    "addr:postcode": "9706",
+    "addr:street": "Rruga Apollonia",
+    "amenity": "restaurant",
+    "name": "Bigipe Vulipo, Zebinu Zumufu, Ksamil 970",
+    "name:en": "Bigipe Vulipo",
+    "name:sq": "Bigipe Vulipo",
+    "phone": "+355 69 628 8072"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6651380386,
+   "lat": 39.7673548,
+   "lon": 19.9941899,
+   "tags": {
+    "addr:postcode": "9701",
+    "addr:street": "Rruga Riviera",
+    "amenity": "restaurant",
+    "cuisine": "local",
+    "name": "Ravefe Beach Bar Ksamil",
+    "name:en": "Ravefe Beach Bar Ksamil",
+    "name:sq": "Ravefe Beach Bar",
+    "phone": "+355 69 779 1805",
+    "website": "https://venue.profile4.business.site/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6651380588,
+   "lat": 39.7729447,
+   "lon": 20.0024044,
+   "tags": {
+    "addr:postcode": "9701",
+    "amenity": "restaurant",
+    "name": "Beach Bar Supuna",
+    "name:en": "Beach Bar Club Supuna",
+    "name:sq": "Beach Bar Club Supuna"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6651394487,
+   "lat": 39.768648,
+   "lon": 19.9929902,
+   "tags": {
+    "addr:postcode": "9701",
+    "amenity": "restaurant",
+    "cuisine": "local",
+    "name": "Pageka, Ksamil, Sea Vapopa Snack Bar",
+    "name:en": "Sea Vapopa Snack Bar",
+    "name:sq": "Sea Vapopa Snack Bar",
+    "phone": "+355 69 617 5989",
+    "website": "https://www.venue2.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6651395987,
+   "lat": 39.7686953,
+   "lon": 19.9913288,
+   "tags": {
+    "addr:postcode": "9701",
+    "amenity": "restaurant",
+    "cuisine": "local",
+    "name": "Bar and Beach Petinu-Popetu",
+    "phone": "+355 69 448 3726"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6651404186,
+   "lat": 39.7757068,
+   "lon": 20.0012443,
+   "tags": {
+    "addr:postcode": "9701",
+    "amenity": "restaurant",
+    "cuisine": "local",
+    "name": "DONIDE-Beach Bar",
+    "phone": "+355 69 861 3412"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6768637285,
+   "lat": 39.7666128,
+   "lon": 20.0021426,
+   "tags": {
+    "addr:street": "Rruga Butrint",
+    "amenity": "restaurant",
+    "name": "Family Kitchen Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7771144586,
+   "lat": 39.7713933,
+   "lon": 20.0042391,
+   "tags": {
+    "addr:city": "Ksamil",
+    "amenity": "restaurant",
+    "contact:facebook": "https://m.facebook.com/venue.profile5/",
+    "cuisine": "balkan;fish;pasta;seafood",
+    "internet_access": "wlan",
+    "name": "Tififo Ranagi",
+    "opening_hours": "Mo-Su 08:00-00:00",
+    "website": "https://ru.restaurantguru.com/venue.profile6/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7797127685,
+   "lat": 39.7725137,
+   "lon": 20.0043244,
+   "tags": {
+    "amenity": "restaurant",
+    "name:en": "Zgara traditional",
+    "name:ru": "Zgara traditional"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8497942217,
+   "lat": 39.7701138,
+   "lon": 20.0039177,
+   "tags": {
+    "amenity": "restaurant",
+    "bench": "yes",
+    "bin": "no",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Restorant Gamofe",
+    "name:en": "Restaurant Gamofe",
+    "shelter": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9998377317,
+   "lat": 39.7660132,
+   "lon": 19.9964117,
+   "tags": {
+    "addr:street": "Rruga Riviera",
+    "amenity": "restaurant",
+    "cuisine": "balkan",
+    "name:en": "Fopolo Beach Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10031894717,
+   "lat": 39.7684379,
+   "lon": 19.99973,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "gilati bipona mipuku",
+    "opening_hours:signed": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11013791244,
+   "lat": 39.7727445,
+   "lon": 20.0006605,
+   "tags": {
+    "addr:city": "Ksamil",
+    "addr:country": "AL",
+    "addr:postcode": "9706",
+    "addr:street": "Rruga Kosova",
+    "amenity": "bar",
+    "brewery": "yes",
+    "contact:facebook": "https://www.facebook.com/venue.profile7/",
+    "internet_access": "yes",
+    "min_age": "18",
+    "mobile": "+355692113114",
+    "name": "Kaveke Beach Club Ksamil",
+    "opening_hours": "Mo-Su 07:00-23:30",
+    "outdoor_seating": "yes",
+    "payment:cash": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11082734958,
+   "lat": 39.7695983,
+   "lon": 19.9881631,
+   "tags": {
+    "amenity": "bar",
+    "name": "Zozime bar"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11209949538,
+   "lat": 39.7686433,
+   "lon": 19.9939013,
+   "tags": {
+    "amenity": "restaurant",
+    "internet_access": "wlan",
+    "name": "Puroti Beach"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11367989469,
+   "lat": 39.7691683,
+   "lon": 20.0035475,
+   "tags": {
+    "amenity": "restaurant",
+    "name:en": "Dibema Kasavi",
+    "website": "https://venue3.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11367989569,
+   "lat": 39.7698759,
+   "lon": 20.0001456,
+   "tags": {
+    "amenity": "restaurant",
+    "name:en": "Duzedi"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11367989669,
+   "lat": 39.7739495,
+   "lon": 20.0020695,
+   "tags": {
+    "amenity": "restaurant",
+    "name:en": "Zanalu Beach Bar & Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12883847201,
+   "lat": 39.7722359,
+   "lon": 20.0052007,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "balkan;barbecue;breakfast;burger;coffee_shop;crepe;grill",
+    "name": "Mirebu Tedeka"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12887353402,
+   "lat": 39.767265,
+   "lon": 20.002376,
+   "tags": {
+    "addr:postcode": "9706",
+    "addr:street": "Rruga Sotira",
+    "amenity": "restaurant",
+    "cuisine": "grill",
+    "name": "Fekipe'bamode Grill Kopeki",
+    "opening_hours": "Su-Fr 10:00-23:00; Sa 10:00-23:30",
+    "outdoor_seating": "yes",
+    "phone": "+355 69 404 0008",
+    "self_service": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12889027601,
+   "lat": 39.770283,
+   "lon": 20.0001246,
+   "tags": {
+    "addr:postcode": "9706",
+    "addr:street": "Rruga Isdora Dunkan",
+    "amenity": "restaurant",
+    "name": "PEPOGO Restaurant Ksamil",
+    "opening_hours": "Mo-Su 08:00-23:30",
+    "outdoor_seating": "yes",
+    "phone": "+355 69 616 7868",
+    "self_service": "no",
+    "website": "https://myqrcode.mobi/venue.profile8/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12967191698,
+   "lat": 39.7796275,
+   "lon": 20.0055781,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Kegige"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12967191699,
+   "lat": 39.7792853,
+   "lon": 20.0064258,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "fish;regional",
+    "name": "Mibeba Fish"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12967196628,
+   "lat": 39.7795617,
+   "lon": 20.0048275,
+   "tags": {
+    "amenity": "bar"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12967228645,
+   "lat": 39.7775042,
+   "lon": 20.006637,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "barbecue",
+    "name": "The Simeba House"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12967229871,
+   "lat": 39.7759709,
+   "lon": 20.0059135,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Vilaga'gogigo ruzani pizza"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12971367660,
+   "lat": 39.7785527,
+   "lon": 20.0011583,
+   "tags": {
+    "amenity": "restaurant",
+    "contact:instagram": "venue.profile9",
+    "cuisine": "barbecue;fish;mediterranean",
+    "name": "Sozusi Beach",
+    "opening_hours": "Mo-Su 09:00-23:00",
+    "phone": "+355 69 8934072"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13160035802,
+   "lat": 39.7725578,
+   "lon": 20.0030997,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Bar Restaurant Vila"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13160130402,
+   "lat": 39.7694229,
+   "lon": 20.0030562,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "local;pasta",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Finaki Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13161628202,
+   "lat": 39.7685874,
+   "lon": 20.0014355,
+   "tags": {
+    "addr:postcode": "9706",
+    "addr:street": "Rruga Alida Hisku",
+    "amenity": "restaurant",
+    "contact:instagram": "venue.profile10",
+    "cuisine": "local",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Lulebi Albanian Authentic Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13162584304,
+   "lat": 39.7728958,
+   "lon": 20.004684,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "barbecue",
+    "name": "Gifalo Grill - Dokuse & Guvadi"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13164792001,
+   "lat": 39.7730188,
+   "lon": 20.0045001,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "mexican;seafood;sushi",
+    "diet:vegetarian": "yes",
+    "email": "venue.profile11@gmail.com",
+    "name": "Zafora Makise",
+    "opening_hours": "Mo-Su 10:00-23:30",
+    "phone": "+355 69 7198296",
+    "website": "https://venue4.al/index.html",
+    "website:menu": "https://venue4.al/menu.html"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13165688801,
+   "lat": 39.7706489,
+   "lon": 20.0037483,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "VITOFI Tusebu & Grill"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13165717201,
+   "lat": 39.7690899,
+   "lon": 20.0003963,
+   "tags": {
+    "amenity": "bar",
+    "name": "Sotufu Vurazu Vedabe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13165718601,
+   "lat": 39.7689269,
+   "lon": 20.0000118,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Sidozo Taverna"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13165724001,
+   "lat": 39.7689255,
+   "lon": 19.9997917,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "local",
+    "name": "Pasasu Traditional Albanian Cuisine"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13165748501,
+   "lat": 39.7686552,
+   "lon": 20.0000585,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "barbecue;local;seafood",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Family traditional"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13165749301,
+   "lat": 39.768606,
+   "lon": 19.9999108,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "local",
+    "name": "Traditional House"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13165851802,
+   "lat": 39.7691294,
+   "lon": 19.9991706,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Senibo Seafood Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13165870501,
+   "lat": 39.768996,
+   "lon": 19.9983074,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Vatupa Sudoka"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13165880301,
+   "lat": 39.7695754,
+   "lon": 19.9995766,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Veruni.Zigego"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13193509597,
+   "lat": 39.7688297,
+   "lon": 20.0020766,
+   "tags": {
+    "amenity": "cafe",
+    "name": "Nodosi Bar Cocktails Varedu"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13193520518,
+   "lat": 39.7702461,
+   "lon": 20.0037014,
+   "tags": {
+    "amenity": "bar",
+    "name": "Fikiru Lounge"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13912671901,
+   "lat": 39.7691394,
+   "lon": 20.0014656,
+   "tags": {
+    "addr:street": "Rruga Alida Hisku",
+    "amenity": "bar",
+    "internet_access": "wlan",
+    "level": "0",
+    "name": "Fanani Lounge"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13912771501,
+   "lat": 39.768316,
+   "lon": 20.0025737,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "grill",
+    "level": "0",
+    "name": "Fanani Sateso and Kukono"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13912775401,
+   "lat": 39.7686524,
+   "lon": 20.0022093,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "greek",
+    "level": "0",
+    "name": "Vapeka'bamode Fast Food"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14226145179,
+   "lat": 39.7660365,
+   "lon": 20.0018586,
+   "tags": {
+    "amenity": "restaurant",
+    "internet_access:fee": "customers",
+    "internet_access:type": "wlan",
+    "name": "Nakodu Nimega",
+    "parking:fee": "no",
+    "smoking": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14226145180,
+   "lat": 39.7657833,
+   "lon": 20.001705,
+   "tags": {
+    "amenity": "restaurant",
+    "description": "The Grill Rafuki, kitchen fuzuka tigono 23:00 beboso mitemi midibi vizode",
+    "internet_access:fee": "customers",
+    "internet_access:type": "wlan",
+    "name": "Grill Nimega",
+    "opening_hours": "Mo-Su 08:30-23:00",
+    "payment:cash": "yes",
+    "payment:debit_cards": "yes",
+    "smoking": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14270329981,
+   "lat": 39.7645373,
+   "lon": 20.0003267,
+   "tags": {
+    "amenity": "restaurant",
+    "internet_access": "yes",
+    "name": "Tatiki Bar",
+    "website": "https://maps.app.goo.gl/venue.profile12/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14273728429,
+   "lat": 39.7565299,
+   "lon": 19.9793615,
+   "tags": {
+    "amenity": "bar"
+   }
+  },
+  {
+   "type": "way",
+   "id": 307262162,
+   "center": {
+    "lat": 39.7677737,
+    "lon": 19.9984499
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Domudi Bar&Restaurant",
+    "name:en": "Hotel-Restaurant Domudi",
+    "name:sq": "Hotel-Restaurant Domudi",
+    "website": "https://venue5.al/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 307262164,
+   "center": {
+    "lat": 39.7679448,
+    "lon": 19.9985687
+   },
+   "tags": {
+    "addr:street": "Rruga Riviera",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Mizaka Femozo",
+    "phone": "+355 69 804 2346"
+   }
+  },
+  {
+   "type": "way",
+   "id": 436080425,
+   "center": {
+    "lat": 39.7675512,
+    "lon": 20.0027481
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Pigivo"
+   }
+  },
+  {
+   "type": "way",
+   "id": 436147519,
+   "center": {
+    "lat": 39.7686104,
+    "lon": 20.0023818
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 436201861,
+   "center": {
+    "lat": 39.768403,
+    "lon": 20.0030743
+   },
+   "tags": {
+    "amenity": "fast_food",
+    "building": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 436207082,
+   "center": {
+    "lat": 39.7730223,
+    "lon": 19.9995114
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "Bopuga"
+   }
+  },
+  {
+   "type": "way",
+   "id": 436687116,
+   "center": {
+    "lat": 39.7684806,
+    "lon": 20.0025406
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Bonuve"
+   }
+  },
+  {
+   "type": "way",
+   "id": 437119565,
+   "center": {
+    "lat": 39.7688193,
+    "lon": 20.0035557
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Pizza Sinape"
+   }
+  },
+  {
+   "type": "way",
+   "id": 437119576,
+   "center": {
+    "lat": 39.7719729,
+    "lon": 20.004389
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Fomiki Restaurant & Cocktail Bar"
+   }
+  },
+  {
+   "type": "way",
+   "id": 437119578,
+   "center": {
+    "lat": 39.7722174,
+    "lon": 20.0043754
+   },
+   "tags": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "name": "Fast Food Kimeko"
+   }
+  },
+  {
+   "type": "way",
+   "id": 437123961,
+   "center": {
+    "lat": 39.7773978,
+    "lon": 20.0138568
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Podese Depope Nivome"
+   }
+  },
+  {
+   "type": "way",
+   "id": 437127339,
+   "center": {
+    "lat": 39.7764343,
+    "lon": 20.0070252
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Pizza Pegafi"
+   }
+  },
+  {
+   "type": "way",
+   "id": 437127350,
+   "center": {
+    "lat": 39.7741623,
+    "lon": 20.0050333
+   },
+   "tags": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "name": "Fast Food Paleli"
+   }
+  },
+  {
+   "type": "way",
+   "id": 437127358,
+   "center": {
+    "lat": 39.7727467,
+    "lon": 20.0042223
+   },
+   "tags": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "name": "4 Vugato"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438521951,
+   "center": {
+    "lat": 39.7738306,
+    "lon": 20.0025551
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Motugo"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438521952,
+   "center": {
+    "lat": 39.7733556,
+    "lon": 20.0028866
+   },
+   "tags": {
+    "addr:postcode": "9701",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "local",
+    "name": "Kivani Beach Restaurant",
+    "phone": "+355 69 295 2883"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438521953,
+   "center": {
+    "lat": 39.7726121,
+    "lon": 20.0027197
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Roroda"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438521954,
+   "center": {
+    "lat": 39.7721769,
+    "lon": 20.0021368
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Vazame"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438521956,
+   "center": {
+    "lat": 39.7728533,
+    "lon": 20.0002496
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Bar Restaurant Numinu"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438521958,
+   "center": {
+    "lat": 39.7723425,
+    "lon": 19.998499
+   },
+   "tags": {
+    "addr:street": "Rruga Panorama",
+    "amenity": "restaurant",
+    "building": "yes",
+    "building:levels": "1",
+    "cuisine": "chicken;kebab;grill",
+    "internet_access": "wlan",
+    "name": "Digomo the best Mizafa",
+    "opening_hours": "Mo-Su 09:00-23:00",
+    "operator": "Moroba Muzone",
+    "phone": "+355692132281"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438521959,
+   "center": {
+    "lat": 39.772852,
+    "lon": 19.9990044
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "indoor_seating": "yes",
+    "name": "Restorant Piceri Zoduva",
+    "outdoor_seating": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438521960,
+   "center": {
+    "lat": 39.7696371,
+    "lon": 20.0001446
+   },
+   "tags": {
+    "addr:city": "Ksamil",
+    "addr:housenumber": "8",
+    "addr:postcode": "9706",
+    "addr:street": "Rruga Alida Hisku",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Pizza Begubi Fipota"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438521962,
+   "center": {
+    "lat": 39.7730618,
+    "lon": 19.9974231
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "contact:instagram": "venue.profile13",
+    "cuisine": "mediterranean",
+    "name": "Bar Restorant 3 Dakure",
+    "name:de": "Bar Restaurant 3 Miguba",
+    "name:en": "Bar Restaurant 3 Pinile",
+    "opening_hours": "Mo-Su 09:30-00:00"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438791303,
+   "center": {
+    "lat": 39.7730625,
+    "lon": 19.9981117
+   },
+   "tags": {
+    "addr:street": "Rruga 4 ishujt",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Restaurant Nuguga",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "phone": "+355 69 964 0037"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438791304,
+   "center": {
+    "lat": 39.7725591,
+    "lon": 19.9977588
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Bar Restorant Zebinu"
+   }
+  },
+  {
+   "type": "way",
+   "id": 677430575,
+   "center": {
+    "lat": 39.7693565,
+    "lon": 20.0002592
+   },
+   "tags": {
+    "addr:city": "Ksamil",
+    "addr:housenumber": "27",
+    "addr:postcode": "9706",
+    "addr:street": "Rruga Alida Hisku",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Veruni. Sodigo"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1092725295,
+   "center": {
+    "lat": 39.7829567,
+    "lon": 20.0065122
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "restaurant",
+    "cuisine": "pizza;italian;mediterranean;seafood",
+    "diet:fish": "yes",
+    "diet:healthy": "yes",
+    "name": "Lenati Beach",
+    "opening_hours": "Mo-Fr 08:00-00:00",
+    "phone": "+355683656304"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1322118100,
+   "center": {
+    "lat": 39.7690324,
+    "lon": 20.001889
+   },
+   "tags": {
+    "addr:postcode": "9706",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Tudene Pizza",
+    "phone": "+355 68 643 3734"
+   }
+  }
+ ]
+}

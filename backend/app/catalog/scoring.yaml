@@ -1,0 +1,62 @@
+# Konfiguracja punktacji leadów (0–100). Wszystkie wartości można zmieniać bez zmian w kodzie.
+
+bands:
+  - {min: 90, key: very_high, label: Bardzo wysoki, label_en: Very high}
+  - {min: 70, key: high, label: Wysoki, label_en: High}
+  - {min: 40, key: medium, label: Średni, label_en: Medium}
+  - {min: 0, key: low, label: Niski, label_en: Low}
+
+# Szansa wynikająca ze statusu strony WWW (przed mnożnikiem pewności).
+website_opportunity:
+  SOCIAL_MEDIA_ONLY: 40
+  NO_WEBSITE_DISCOVERED: 36
+  DIRECTORY_ONLY: 32
+  WEBSITE_NEEDS_REVIEW: 30
+  WEBSITE_FOUND: 0
+  INSUFFICIENT_DATA: 0
+
+# "Do ręcznej weryfikacji" bez potwierdzonej niedziałającej strony to słaby sygnał szansy.
+review_likely_site: 6      # znaleziono prawdopodobną stronę firmy
+review_unchecked: 12       # strona nie odpowiada / blokuje sprawdzenie
+
+# Strona istnieje, ale na darmowym kreatorze – możliwa modernizacja.
+free_builder_bonus: 14
+
+# Mnożnik zależny od tego, jak dokładnie szukaliśmy strony (brak strony nigdy nie jest pewnikiem).
+absence_evidence_factor:
+  none: 0.5
+  sources: 0.45
+  probe: 0.6
+  search: 0.85
+  manual: 1.0
+
+industry_points: 15      # × value_weight branży
+market_points: 10        # × tourism_weight (hospitality) lub market_weight (usługi lokalne)
+
+contact:
+  valid_phone: 10
+  social_profile: 5
+
+activity:
+  overture_confidence_high: 5     # confidence >= 0.8
+  overture_confidence_threshold: 0.8
+  opening_hours: 3
+  multiple_sources: 5             # potwierdzenie w >= 2 niezależnych źródłach
+
+penalties:
+  no_contact_no_address: -15
+  low_confidence: -8              # Overture confidence < 0.5 i brak potwierdzenia w OSM
+  low_confidence_threshold: 0.5
+  chain: -30
+
+# Leady "do działania": wynik >= progu + użyteczny kontakt.
+actionable_min_score: 70
+
+# Redesign: potwierdzona strona z brakami widocznymi w NASZYM pobraniu strony (bez zgadywania).
+redesign:
+  free_builder: 14
+  no_https: 6
+  no_mobile_viewport: 8
+  old_copyright: 4
+  old_copyright_years: 3
+  cap: 18
